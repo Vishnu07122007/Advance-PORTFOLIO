@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Vishnu PORTFOLIO</title>
+    <link rel="icon" type="image/x-icon" href="assets/logos/favicon.ico" />
 
     <!-- Tailwind ONLY (no custom <style>) -->
     <!-- If you're not building locally, this CDN is a safe drop-in. -->
@@ -27,30 +28,37 @@
   <body class="bg-slate-900">
 
     <!-- Header -->
-    <header class="flex justify-between items-center bg-black w-full h-16 px-4 sticky top-0 z-50 border-b border-slate-800/60">
-      <div class="text-2xl font-bold text-brand-400">
-        <h1>
-          VISHNU DAYAL <span class="hidden lg:inline">KASHAUDHAN</span>
-        </h1>
-      </div>
+    <header class="flex justify-between items-center bg-black w-full h-16 px-4 sticky top-0 z-50">
+    <!-- Logo / Name -->
+     <a href="index.html">
+    <div class="text-2xl font-bold text-blue-500">
+      <h1>
+        VISHNU DAYAL
+        <span class=""></span>
+        <span class="hidden lg:inline">KASHAUDHAN</span>
+      </h1>
+    </div>
+      </a>
+    <!-- Navigation Menu -->
+    <nav>
+      <ul id="nav-links" class="hidden md:flex flex-col md:flex-row gap-2 px-3 text-white font-medium absolute md:static top-16 left-0 bg-black w-full md:w-auto">
+        <a class="block px-4 py-2" href="index.html">Home</a>
+        <a class="block px-4 py-2" href="about.html">About</a>
+        <a class="block px-4 py-2" href="skills.html">Skills</a>
+        <a class="block px-4 py-2" href="projects.html">Project</a>
+        <a class="block px-4 py-2" href="certificates.html">Certificates</a>
+        <a class="block px-4 py-2" href="contacts.html">Contact</a>
+      </ul>
+    </nav>
 
-      <nav>
-        <ul id="nav-links" class="hidden md:flex flex-col md:flex-row gap-2 px-3 text-white font-medium absolute md:static top-16 left-0 bg-black w-full md:w-auto">
-          <a class="block px-4 py-2 hover:text-brand-400" href="index.html">Home</a>
-          <a class="block px-4 py-2 hover:text-brand-400" href="about.html">About</a>
-          <a class="block px-4 py-2 hover:text-brand-400" href="skills.html">Skills</a>
-          <a class="block px-4 py-2 hover:text-brand-400" href="projects.html">Project</a>
-          <a class="block px-4 py-2 hover:text-brand-400" href="certificates.html">Certificates</a>
-          <a class="block px-4 py-2 hover:text-brand-400" href="contacts.html">Contact</a>
-        </ul>
-      </nav>
+    <!-- Hamburger Menu (Mobile) -->
+    <div id="menu-btn" class="md:hidden flex flex-col gap-1 cursor-pointer">
+      <span class="block w-6 h-0.5 bg-white"></span>
+      <span class="block w-6 h-0.5 bg-white"></span>
+      <span class="block w-6 h-0.5 bg-white"></span>
+    </div>
+  </header>
 
-      <button id="menu-btn" aria-label="Open menu" class="md:hidden flex flex-col gap-1 cursor-pointer">
-        <span class="block w-6 h-0.5 bg-white"></span>
-        <span class="block w-6 h-0.5 bg-white"></span>
-        <span class="block w-6 h-0.5 bg-white"></span>
-      </button>
-    </header>
 
     <!-- Main Content -->
     <main>

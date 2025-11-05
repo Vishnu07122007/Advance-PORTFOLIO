@@ -22,8 +22,8 @@
 </head>
 <body class="bg-slate-900 text-white">
 
-  <!-- Header / Navbar -->
-  <header class="flex justify-between items-center bg-black w-full h-16 px-4 sticky top-0 z-50">
+ <!-- Header -->
+    <header class="flex justify-between items-center bg-black w-full h-16 px-4 sticky top-0 z-50">
     <!-- Logo / Name -->
     <div class="text-2xl font-bold text-blue-500">
       <h1>
@@ -35,13 +35,13 @@
 
     <!-- Navigation Menu -->
     <nav>
-      <ul id="nav-links" class="hidden md:flex flex-col md:flex-row gap-4 px-3 text-white font-medium absolute md:static top-16 left-0 bg-black w-full md:w-auto">
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="skills.html">Skills</a>
-        <a href="projects.html">Project</a>
-        <a href="certificates.html">Certificates</a>
-        <a href="contacts.html">Contact</a>
+      <ul id="nav-links" class="hidden md:flex flex-col md:flex-row gap-2 px-3 text-white font-medium absolute md:static top-16 left-0 bg-black w-full md:w-auto">
+        <a class="block px-4 py-2" href="index.html">Home</a>
+        <a class="block px-4 py-2" href="about.html">About</a>
+        <a class="block px-4 py-2" href="skills.html">Skills</a>
+        <a class="block px-4 py-2" href="projects.html">Project</a>
+        <a class="block px-4 py-2" href="certificates.html">Certificates</a>
+        <a class="block px-4 py-2" href="contacts.html">Contact</a>
       </ul>
     </nav>
 
@@ -85,229 +85,109 @@
 
     </div>
 
-     <!--Start of Skill-->
-    <div draggable="false">
-      <h1 class="text-3xl font-bold justify-center flex p-3 mb-2">Skills</h1>
-       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 place-items-stretch"draggable="false" >
-       <a href="skills.html" target="_parent" draggable="false" >
-    <div
-      class="bg-slate-800 text-white p-6 md:p-8 rounded-xl shadow-lg flex flex-row items-center space-x-4 transform transition duration-300 ease-out hover:-translate-y-2 hover:scale-105 hover:shadow-2xl"
-    >
-      <img
-        class="w-12 h-12 md:w-16 md:h-16 select-none"
-        src="assets/logos/html.png"
-        alt="HTML Logo"
-        draggable="false"
-      />
-      <div class="flex flex-col">
-        <h2 class="text-xl md:text-2xl font-bold">HTML</h2>
+    <!-- Start of Skill (horizontal scroll) -->
+    <div class="max-w-6xl w-full">
+      <div class="flex items-center justify-between mb-2 px-2">
+        <h1 class="text-3xl font-bold">Skills</h1>
+        <a href="skills.html" class="text-sm bg-blue-500 hover:bg-blue-700 text-white px-3 py-2 rounded-full">See All</a>
       </div>
-    </div>  
-    </a>
-     <a href="skills.html" target="_parent" draggable="false" >
-    <div
-      class="bg-slate-800 text-white p-6 md:p-8 rounded-xl shadow-lg flex flex-row items-center space-x-4 transform transition duration-300 ease-out hover:-translate-y-2 hover:scale-105 hover:shadow-2xl"
-    >
-      <img
-        class="w-12 h-12 md:w-16 md:h-16 select-none"
-        src="./assets/logos/css.png"
-        alt="CSS Logo"
-        draggable="false"
-      />
-      <div class="flex flex-col">
-        <h2 class="text-xl md:text-2xl font-bold">CSS</h2>
-      </div>
-    </div>  
-    </a>
-     <a href="skills.html" target="_parent"draggable="false" >
-    <div
-      class="bg-slate-800 text-white p-6 md:p-8 rounded-xl shadow-lg flex flex-row items-center space-x-4 transform transition duration-300 ease-out hover:-translate-y-2 hover:scale-105 hover:shadow-2xl"
-    >
-      <img
-        class="w-12 h-12 md:w-16 md:h-16 select-none"
-        src="./assets/logos/JavaScript.png"
-        alt="JavaScript Logo"
-        draggable="false"
-      />
-      <div class="flex flex-col">
-        <h2 class="text-xl md:text-2xl font-bold">JavaScript</h2>
-      </div>
-    </div>  
-    </a>
-     <a href="skills.html" target="_parent"draggable="false" >
-    <div
-      class="bg-slate-800 text-white p-6 md:p-8 rounded-xl shadow-lg flex flex-row items-center space-x-4 transform transition duration-300 ease-out hover:-translate-y-2 hover:scale-105 hover:shadow-2xl"
-    >
-      <img
-        class="w-12 h-12 md:w-16 md:h-16 select-none"
-        src="./assets/logos/java.png"
-        alt="java Logo"
-        draggable="false"
-      />
-      <div class="flex flex-col">
-        <h2 class="text-xl md:text-2xl font-bold">JAVA</h2>
-      </div>
-    </div>  
-    </a>
-     <a href="skills.html" target="_parent"draggable="false" >
-    <div
-      class="bg-slate-800 text-white p-6 md:p-8 rounded-xl shadow-lg flex flex-row items-center space-x-4 transform transition duration-300 ease-out hover:-translate-y-2 hover:scale-105 hover:shadow-2xl"
-    >
-      <img
-        class="w-12 h-12 md:w-16 md:h-16 select-none"
-        src="./assets/logos/Python.png"
-        alt="Python Logo"
-        draggable="false"
-      />
-      <div class="flex flex-col">
-        <h2 class="text-xl md:text-2xl font-bold">PYTHON</h2>
-      </div>
-    </div>  
-    </a>
-     <a href="skills.html" target="_parent"draggable="false" >
-    <div
-      class="bg-slate-800 text-white p-6 md:p-8 rounded-xl shadow-lg flex flex-row items-center space-x-4 transform transition duration-300 ease-out hover:-translate-y-2 hover:scale-105 hover:shadow-2xl"
-    >
-      <img
-        class="w-12 h-12 md:w-16 md:h-16 select-none"
-        src="./assets/logos/Tailwind.png"
-        alt="Tailwind Logo"
-        draggable="false"
-      />
-      <div class="flex flex-col">
-        <h2 class="text-xl md:text-2xl font-bold">Tailwind CSS</h2>
-      </div>
-    </div>  
-    </a>
-     <a href="skills.html" target="_parent"draggable="false" >
-    <div
-      class="bg-slate-800 text-white p-6 md:p-8 rounded-xl shadow-lg flex flex-row items-center space-x-4 transform transition duration-300 ease-out hover:-translate-y-2 hover:scale-105 hover:shadow-2xl"
-    >
-      <img
-        class="w-12 h-12 md:w-16 md:h-16 select-none"
-        src="./assets/logos/Bootstrap.png"
-        alt="Bootstrap Logo"
-        draggable="false"
-      />
-      <div class="flex flex-col">
-        <h2 class="text-xl md:text-2xl font-bold">Bootstrap</h2>
-      </div>
-    </div>  
-    </a>
-    <a href="skills.html" target="_parent"draggable="false" >
-    <div
-      class="bg-slate-800 text-white p-6 md:p-8 rounded-xl shadow-lg flex flex-row items-center space-x-4 transform transition duration-300 ease-out hover:-translate-y-2 hover:scale-105 hover:shadow-2xl"
-    >
-      <img
-        class="w-12 h-12 md:w-16 md:h-16 select-none"
-        src="./assets/logos/React.png"
-        alt="React Logo"
-        draggable="false"
-      />
-      <div class="flex flex-col">
-        <h2 class="text-xl md:text-2xl font-bold">React</h2>
-      </div>
-    </div>  
-    </a>
-    <a href="skills.html" target="_parent"draggable="false" >
-    <div
-      class="bg-slate-800 text-white p-6 md:p-8 rounded-xl shadow-lg flex flex-row items-center space-x-4 transform transition duration-300 ease-out hover:-translate-y-2 hover:scale-105 hover:shadow-2xl"
-    >
-      <img
-        class="w-12 h-12 md:w-16 md:h-16 select-none"
-        src="./assets/logos/c.png"
-        alt="C Logo"
-        draggable="false"
-      />
-      <div class="flex flex-col">
-        <h2 class="text-xl md:text-2xl font-bold">C</h2>
-      </div>
-    </div>  
-    </a>
-    </div>
-    </div>
-    <!--End of Skill-->
 
+      <div class="overflow-x-auto py-4 px-2">
+        <div class="flex gap-6 w-max">
+          <!-- Card (repeatable) -->
+          <a href="skills.html" class="flex-shrink-0 min-w-[220px]" draggable="false">
+            <div class="bg-slate-800 text-white p-6 rounded-xl shadow-lg flex items-center space-x-4 transform transition duration-300 ease-out hover:-translate-y-2 hover:scale-105">
+              <img class="w-12 h-12 md:w-16 md:h-16 select-none" src="assets/logos/html.png" alt="HTML Logo" draggable="false" />
+              <div>
+                <h2 class="text-xl md:text-2xl font-bold">HTML</h2>
+              </div>
+            </div>
+          </a>
 
-    <!--Start of Project-->
-    <div draggable="false" >
-      <h1 class="text-3xl font-bold justify-center flex p-3 mb-2">Projects</h1>
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 place-items-stretch">
-       <a href="projects.html" target="_parent" draggable="false" >
-    <div
-      class="bg-slate-800 text-white p-6 md:p-8 rounded-xl shadow-lg flex flex-row items-center space-x-4 transform transition duration-300 ease-out hover:-translate-y-2 hover:scale-105 hover:shadow-2xl">
-      <img
-        class="w-12 h-12 md:w-16 md:h-16 select-none"
-        src="assets/logos/html.png"
-        alt="HTML Logo"
-        draggable="false"
-      />
-      <div class="flex flex-col">
-        <h2 class="text-xl md:text-2xl font-bold">WaveRockerz</h2>
+          <a href="skills.html" class="flex-shrink-0 min-w-[220px]" draggable="false">
+            <div class="bg-slate-800 text-white p-6 rounded-xl shadow-lg flex items-center space-x-4 transform transition duration-300 ease-out hover:-translate-y-2 hover:scale-105"></div>
+              <img class="w-12 h-12 md:w-16 md:h-16 select-none" src="./assets/logos/css.png" alt="CSS Logo" draggable="false" />
+              <div>
+                <h2 class="text-xl md:text-2xl font-bold">CSS</h2>
+              </div>
+            </div>
+          </a>
+
+          <a href="skills.html" class="flex-shrink-0 min-w-[220px]" draggable="false">
+            <div class="bg-slate-800 text-white p-6 rounded-xl shadow-lg flex items-center space-x-4 transform transition duration-300 ease-out hover:-translate-y-2 hover:scale-105">
+              <img class="w-12 h-12 md:w-16 md:h-16 select-none" src="./assets/logos/JavaScript.png" alt="JavaScript Logo" draggable="false" />
+              <div>
+                <h2 class="text-xl md:text-2xl font-bold">JavaScript</h2>
+              </div>
+            </div>
+          </a>
+
+          <a href="skills.html" class="flex-shrink-0 min-w-[220px]" draggable="false">
+            <div class="bg-slate-800 text-white p-6 rounded-xl shadow-lg flex items-center space-x-4 transform transition duration-300 ease-out hover:-translate-y-2 hover:scale-105">
+              <img class="w-12 h-12 md:w-16 md:h-16 select-none" src="./assets/logos/java.png" alt="Java Logo" draggable="false" />
+              <div>
+                <h2 class="text-xl md:text-2xl font-bold">JAVA</h2>
+              </div>
+            </div>
+          </a>
+
+          <a href="skills.html" class="flex-shrink-0 min-w-[220px]" draggable="false">
+            <div class="bg-slate-800 text-white p-6 rounded-xl shadow-lg flex items-center space-x-4 transform transition duration-300 ease-out hover:-translate-y-2 hover:scale-105">
+              <img class="w-12 h-12 md:w-16 md:h-16 select-none" src="./assets/logos/Python.png" alt="Python Logo" draggable="false" />
+              <div>
+                <h2 class="text-xl md:text-2xl font-bold">PYTHON</h2>
+              </div>
+            </div>
+          </a>
+
+          <a href="skills.html" class="flex-shrink-0 min-w-[220px]" draggable="false">
+            <div class="bg-slate-800 text-white p-6 rounded-xl shadow-lg flex items-center space-x-4 transform transition duration-300 ease-out hover:-translate-y-2 hover:scale-105">
+              <img class="w-12 h-12 md:w-16 md:h-16 select-none" src="./assets/logos/Tailwind.png" alt="Tailwind Logo" draggable="false" />
+              <div>
+                <h2 class="text-xl md:text-2xl font-bold">Tailwind CSS</h2>
+              </div>
+            </div>
+          </a>
+
+          <!-- Add more skill cards as needed -->
+        </div>
       </div>
-    </div>  
-    </a>
-     <a href="skills.html" target="_parent" draggable="false" >
-    <div
-      class="bg-slate-800 text-white p-6 md:p-8 rounded-xl shadow-lg flex flex-row items-center space-x-4 transform transition duration-300 ease-out hover:-translate-y-2 hover:scale-105 hover:shadow-2xl">
-      <img
-        class="w-12 h-12 md:w-16 md:h-16 select-none"
-        src="./assets/logos/css.png"
-        alt="CSS Logo"
-        draggable="false"
-      />
-      <div class="flex flex-col">
-        <h2 class="text-xl md:text-2xl font-bold">CSS</h2>
-      </div>
-    </div>  
-    </a>
-     <a href="skills.html" target="_parent"draggable="false" >
-    <div
-      class="bg-slate-800 text-white p-6 md:p-8 rounded-xl shadow-lg flex flex-row items-center space-x-4 transform transition duration-300 ease-out hover:-translate-y-2 hover:scale-105 hover:shadow-2xl"
-    >
-      <img
-        class="w-12 h-12 md:w-16 md:h-16 select-none"
-        src="./assets/logos/JavaScript.png"
-        alt="JavaScript Logo"
-        draggable="false"
-      />
-      <div class="flex flex-col">
-        <h2 class="text-xl md:text-2xl font-bold">JavaScript</h2>
-      </div>
-    </div>  
-    </a>
-     <a href="skills.html" target="_parent"draggable="false" >
-    <div
-      class="bg-slate-800 text-white p-6 md:p-8 rounded-xl shadow-lg flex flex-row items-center space-x-4 transform transition duration-300 ease-out hover:-translate-y-2 hover:scale-105 hover:shadow-2xl"
-    >
-      <img
-        class="w-12 h-12 md:w-16 md:h-16 select-none"
-        src="./assets/logos/java.png"
-        alt="java Logo"
-        draggable="false"
-      />
-      <div class="flex flex-col">
-        <h2 class="text-xl md:text-2xl font-bold">JAVA</h2>
-      </div>
-    </div>  
-    </a>
-     <a href="skills.html" target="_parent"draggable="false" >
-    <div
-      class="bg-slate-800 text-white p-6 md:p-8 rounded-xl shadow-lg flex flex-row items-center space-x-4 transform transition duration-300 ease-out hover:-translate-y-2 hover:scale-105 hover:shadow-2xl"
-    >
-      <img
-        class="w-12 h-12 md:w-16 md:h-16 select-none"
-        src="./assets/logos/Python.png"
-        alt="Python Logo"
-        draggable="false"
-      />
-      <div class="flex flex-col">
-        <h2 class="text-xl md:text-2xl font-bold">PYTHON</h2>
-      </div>
-    </div>  
-    </a>
     </div>
+    <!-- End of Skill -->
+
+    <!-- Start of Project (horizontal scroll) -->
+    <div class="max-w-6xl w-full">
+      <div class="flex items-center justify-between mb-2 px-2">
+        <h1 class="text-3xl font-bold">Projects</h1>
+        <a href="projects.html" class="text-sm bg-blue-500 hover:bg-blue-700 text-white px-3 py-2 rounded-full">See All</a>
+      </div>
+
+      <div class="overflow-x-auto py-4 px-2">
+        <div class="flex gap-6 w-max">
+          <a href="projects.html" class="flex-shrink-0 min-w-[260px]" draggable="false">
+            <div class="bg-slate-800 text-white p-6 rounded-xl shadow-lg flex items-center space-x-4 transform transition duration-300 ease-out hover:-translate-y-2 hover:scale-105">
+              <img class="w-12 h-12 md:w-16 md:h-16 select-none" src="assets/logos/Waverockerz logo.png" alt="WaveRockerz Logo" draggable="false" />
+              <div>
+                <h2 class="text-xl md:text-2xl font-bold">WaveRockerz</h2>
+              </div>
+            </div>
+          </a>
+
+          <!-- Example additional project card -->
+          <a href="projects.html" class="flex-shrink-0 min-w-[260px]" draggable="false">
+            <div class="bg-slate-800 text-white p-6 rounded-xl shadow-lg flex items-center space-x-4 transform transition duration-300 ease-out hover:-translate-y-2 hover:scale-105">
+              <img class="w-12 h-12 md:w-16 md:h-16 select-none" src="assets/logos/Waverockerz logo.png" alt="Project Logo" draggable="false" />
+              <div>
+                <h2 class="text-xl md:text-2xl font-bold">Project Two</h2>
+              </div>
+            </div>
+          </a>
+
+          <!-- Add more project cards as needed -->
+        </div>
+      </div>
     </div>
+    <!-- End of Project -->
 <!--End of Project-->
 
 

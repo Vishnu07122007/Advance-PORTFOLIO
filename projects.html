@@ -26,13 +26,13 @@
 
     <!-- Navigation Menu -->
     <nav>
-      <ul id="nav-links" class="hidden md:flex flex-col md:flex-row gap-4 px-3 text-white font-medium absolute md:static top-16 left-0 bg-black w-full md:w-auto">
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="skills.html">Skills</a>
-        <a href="projects.html">Project</a>
-        <a href="certificates.html">Certificates</a>
-        <a href="contacts.html">Contact</a>
+      <ul id="nav-links" class="hidden md:flex flex-col md:flex-row gap-2 px-3 text-white font-medium absolute md:static top-16 left-0 bg-black w-full md:w-auto">
+        <a class="block px-4 py-2" href="index.html">Home</a>
+        <a class="block px-4 py-2" href="about.html">About</a>
+        <a class="block px-4 py-2" href="skills.html">Skills</a>
+        <a class="block px-4 py-2" href="projects.html">Project</a>
+        <a class="block px-4 py-2" href="certificates.html">Certificates</a>
+        <a class="block px-4 py-2" href="contacts.html">Contact</a>
       </ul>
     </nav>
 
@@ -46,117 +46,287 @@
 
     <!-- Main Content -->
     <main>
-      <div class="bg-slate-900 p-10 select-none">
-        <h1 class="text-white font-bold md:text-4xl text-2xl flex justify-center p-1 m-6 pb-5">Projects</h1>
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 place-items-stretch">
+      <div class="bg-slate-900 select-none">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+          <h1 class="text-white font-bold md:text-4xl text-2xl flex justify-center p-1 m-6 pb-5">Projects</h1>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 place-items-stretch">
 
-          <!-- Card 1: HTML 5 -->
+          <!-- Card 1: WAVEROCKERZ -->
           <div
-            class="bg-slate-800 text-white p-8 rounded-xl shadow-lg flex flex-col items-center space-y-4 
-                   transform transition duration-300 ease-out hover:-translate-y-3 hover:scale-105 hover:shadow-2xl"
+            class="bg-slate-800 text-white p-6 rounded-xl shadow-lg flex flex-col items-stretch space-y-4 w-full h-full justify-between
+                   transition-shadow duration-200 ease-in-out hover:shadow-2xl"
+            role="article"
+            aria-labelledby="html-card-title"
           >
-            <img class="w-24 h-24 select-none" src="./assets/logos/html.png" alt="Html icon" draggable="false" />
-            <h2 class="text-2xl font-bold">HTML 5</h2>
-            <p class="text-center text-gray-300">
-              HTML5 is the backbone of the web. It defines the structure of web pages using elements like headings, paragraphs, images, and links.
+            <img
+              class="w-20 h-20 object-contain rounded-full bg-slate-900 p-2 mx-auto"
+              src="./assets/logos/Waverockerz logo.png"
+              alt="WaveRockerz logo"
+              draggable="false"
+            />
+
+            <h2 id="html-card-title" class="text-2xl font-semibold text-center">WaveRockerz</h2>
+
+            <p class="text-center text-gray-300 text-sm leading-relaxed">
+              WAVEROCKERZ is a Spotify-like UI clone built with HTML5, using an alternate layout and styling for a fresh look.
             </p>
+
+            <!-- Action buttons -->
+            <div class="w-full flex flex-col sm:flex-row gap-3 mt-auto">
+              <!-- View Source Code -->
+              <a
+                href="https://github.com/Vishnu07122007/AI-Heaalthcare"
+                target="_blank"
+                rel="noopener noreferrer"
+                 class="flex-1 text-center px-4 py-2 border border-blue-500 bg-transparent hover:bg-blue-600 hover:text-white rounded-md text-blue-100 font-semibold text-sm focus:outline-none focus:ring-2 focus:ring-blue-400"
+                aria-label="View source code on GitHub"
+              >
+                Source Code
+              </a>
+
+              <!-- Preview -->
+              <a
+                href="errorpage.html"
+                target="_blank"
+                rel="noopener noreferrer"
+               
+                class="flex-1 text-center px-4 py-2 bg-blue-600 hover:bg-blue-500 rounded-md text-white font-semibold text-sm focus:outline-none focus:ring-2 focus:ring-blue-400"
+                aria-label="Preview live demo"
+              >
+                Preview
+              </a>
+            </div>
           </div>
 
-          <!-- Card 2: CSS 3 -->
+          <!-- Card 2  TO DO WEBSITE -->
           <div
-            class="bg-slate-800 text-white p-8 rounded-xl shadow-lg flex flex-col items-center space-y-4 
-                   transform transition duration-300 ease-out hover:-translate-y-3 hover:scale-105 hover:shadow-2xl"
+            class="bg-slate-800 text-white p-6 rounded-xl shadow-lg flex flex-col items-stretch space-y-4 w-full h-full justify-between
+                   transition-shadow duration-200 ease-in-out hover:shadow-2xl"
+            role="article"
+            aria-labelledby="html-card-title"
           >
-            <img class="w-24 h-24 select-none" src="./assets/logos/css.png" alt="CSS icon" draggable="false" />
-            <h2 class="text-2xl font-bold">CSS 3</h2>
-            <p class="text-center text-gray-300">
-              CSS3 is used to style web pages with colors, layouts, transitions, and animations, making websites visually appealing.
+            <img
+              class="w-20 h-20 object-contain rounded-full bg-slate-900 p-2 mx-auto"
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRueyFd0JlPh8_z-gFk4ga8PI-DueWsZIDwaE0_iu1oOm8NI3W9eoQ_rBLWJNY-SE_LxlQ&usqp=CAU"
+              alt="HTML5 logo"
+              draggable="false"
+            />
+
+            <h2 id="html-card-title" class="text-2xl font-semibold text-center">TO DO WEBSITE</h2>
+
+            <p class="text-center text-gray-300 text-sm leading-relaxed">
+              TO DO WEBSITE is a task management application built with HTML5 CSS JavaScript, featuring a clean layout and intuitive design.
             </p>
+
+            <!-- Action buttons -->
+            <div class="w-full flex flex-col sm:flex-row gap-3 mt-auto">
+              <!-- View Source Code -->
+              <a
+                href="https://github.com/Vishnu07122007/Advance-To-Do-Website"
+                target="_blank"
+                rel="noopener noreferrer"
+                 class="flex-1 text-center px-4 py-2 border border-blue-500 bg-transparent hover:bg-blue-600 hover:text-white rounded-md text-blue-100 font-semibold text-sm focus:outline-none focus:ring-2 focus:ring-blue-400"
+                aria-label="View source code on GitHub"
+              >
+                Source Code
+              </a>
+
+              <!-- Preview -->
+              <a
+                href="https://vishnu07122007.github.io/Advance-To-Do-Website/"
+                target="_blank"
+                rel="noopener noreferrer"
+               
+                class="flex-1 text-center px-4 py-2 bg-blue-600 hover:bg-blue-500 rounded-md text-white font-semibold text-sm focus:outline-none focus:ring-2 focus:ring-blue-400"
+                aria-label="Preview live demo"
+              >
+                Preview
+              </a>
+            </div>
           </div>
 
-          <!-- Card 3: JavaScript -->
+
+            <!-- Card 3:Calculator -->
           <div
-            class="bg-slate-800 text-white p-8 rounded-xl shadow-lg flex flex-col items-center space-y-4 
-                   transform transition duration-300 ease-out hover:-translate-y-3 hover:scale-105 hover:shadow-2xl"
+            class="bg-slate-800 text-white p-6 rounded-xl shadow-lg flex flex-col items-stretch space-y-4 w-full h-full justify-between
+                   transition-shadow duration-200 ease-in-out hover:shadow-2xl"
+            role="article"
+            aria-labelledby="html-card-title"
           >
-            <img class="w-24 h-24 select-none" src="./assets/logos/JavaScript.png" alt="JavaScript icon" draggable="false" />
-            <h2 class="text-2xl font-bold">JavaScript</h2>
-            <p class="text-center text-gray-300">
-              JavaScript brings interactivity to the web by handling dynamic content, form validation, events, and animations.
+            <img
+              class="w-20 h-20 object-contain rounded-full bg-slate-900 p-2 mx-auto"
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlSKUph_kOUmQ-NrH0QgeD4mqZB85shJUMNQ&s"
+              alt="calculator logo"
+              draggable="false"
+            />
+
+            <h2 id="html-card-title" class="text-2xl font-semibold text-center">CALCULATOR</h2>
+
+            <p class="text-center text-gray-300 text-sm leading-relaxed">
+              CALCULATOR is a simple web-based calculator built with HTML5, CSS, and JavaScript, featuring a clean and intuitive design with basic arithmetic functionalities and responsive layout for various devices and also have dual themes (light and dark mode).
             </p>
+
+            <!-- Action buttons -->
+            <div class="w-full flex flex-col sm:flex-row gap-3 mt-auto">
+              <!-- View Source Code -->
+              <a
+                href="https://github.com/Vishnu07122007/CodeAlpha_Calculator"
+                target="_blank"
+                rel="noopener noreferrer"
+                 class="flex-1 text-center px-4 py-2 border border-blue-500 bg-transparent hover:bg-blue-600 hover:text-white rounded-md text-blue-100 font-semibold text-sm focus:outline-none focus:ring-2 focus:ring-blue-400"
+                aria-label="View source code on GitHub"
+              >
+                Source Code
+              </a>
+
+              <!-- Preview -->
+              <a
+                href=" https://vishnu07122007.github.io/CodeAlpha_Calculator/"
+                target="_blank"
+                rel="noopener noreferrer"
+               
+                class="flex-1 text-center px-4 py-2 bg-blue-600 hover:bg-blue-500 rounded-md text-white font-semibold text-sm focus:outline-none focus:ring-2 focus:ring-blue-400"
+                aria-label="Preview live demo"
+              >
+                Preview
+              </a>
+            </div>
+          </div>
+           <!-- Card 4: Image Gallery -->
+        <div
+            class="bg-slate-800 text-white p-6 rounded-xl shadow-lg flex flex-col items-stretch space-y-4 w-full h-full justify-between
+                   transition-shadow duration-200 ease-in-out hover:shadow-2xl"
+            role="article"
+            aria-labelledby="html-card-title"
+          >
+            <img
+              class="w-20 h-20 object-contain rounded-full bg-slate-900 p-2 mx-auto"
+              src="https://static.vecteezy.com/system/resources/thumbnails/022/187/219/small/landscape-photo-3d-icon-illustration-png.png"
+              alt="Image Gallery logo"
+              draggable="false"
+            />
+
+            <h2 id="html-card-title" class="text-2xl font-semibold text-center">Image Gallery</h2>
+
+            <p class="text-center text-gray-300 text-sm leading-relaxed">
+              Image Gallery is a simple web-based image gallery built with HTML5, CSS, and JavaScript, featuring a clean and intuitive design with basic image viewing functionalities and responsive layout for various devices.
+            </p>
+
+            <!-- Action buttons -->
+            <div class="w-full flex flex-col sm:flex-row gap-3 mt-auto">
+              <!-- View Source Code -->
+              <a
+                href="https://github.com/Vishnu07122007/CodeAlpha_Image-Gallery"
+                target="_blank"
+                rel="noopener noreferrer"
+                 class="flex-1 text-center px-4 py-2 border border-blue-500 bg-transparent hover:bg-blue-600 hover:text-white rounded-md text-blue-100 font-semibold text-sm focus:outline-none focus:ring-2 focus:ring-blue-400"
+                aria-label="View source code on GitHub"
+              >
+                Source Code
+              </a>
+
+              <!-- Preview -->
+              <a
+                href="https://vishnu07122007.github.io/CodeAlpha_Image-Gallery/"
+                target="_blank"
+                rel="noopener noreferrer"
+                
+                class="flex-1 text-center px-4 py-2 bg-blue-600 hover:bg-blue-500 rounded-md text-white font-semibold text-sm focus:outline-none focus:ring-2 focus:ring-blue-400"
+                aria-label="Preview live demo"
+              >
+                Preview
+              </a>
+            </div>
+          </div>
+           <!-- Card 5: Space Shooter -->
+       <div
+       class="bg-slate-800 text-white p-6 rounded-xl shadow-lg flex flex-col items-stretch space-y-4 w-full h-full justify-between
+                   transition-shadow duration-200 ease-in-out hover:shadow-2xl"
+            role="article"
+            aria-labelledby="html-card-title"
+          >
+            <img
+              class="w-20 h-20 object-contain rounded-full bg-slate-900 p-2 mx-auto"
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGG6-BEtUHDhMAqVgXexelAPpexaKxoxS9zNHXLh49UfmMBa07H7rQL9jGGyofZoFhRuI&usqp=CAU"
+              alt="Space Shooter logo"
+              draggable="false"
+            />
+
+            <h2 id="html-card-title" class="text-2xl font-semibold text-center">Space Shooter</h2>
+
+            <p class="text-center text-gray-300 text-sm leading-relaxed">
+              Space Shooter is a simple web-based game built with HTML5, CSS, and JavaScript, featuring a clean and intuitive design with basic shooting functionalities.
+            </p>
+
+            <!-- Action buttons -->
+            <div class="w-full flex flex-col sm:flex-row gap-3 mt-auto">
+              <!-- View Source Code -->
+              <a
+                href="https://github.com/Vishnu07122007/space-shooter"
+                target="_blank"
+                rel="noopener noreferrer"
+                 class="flex-1 text-center px-4 py-2 border border-blue-500 bg-transparent hover:bg-blue-600 hover:text-white rounded-md text-blue-100 font-semibold text-sm focus:outline-none focus:ring-2 focus:ring-blue-400"
+                aria-label="View source code on GitHub"
+              >
+                Source Code
+              </a>
+
+              <!-- Preview -->
+              <a
+                href=" https://vishnu07122007.github.io/space-shooter/"
+                target="_blank"
+                rel="noopener noreferrer"
+               
+                class="flex-1 text-center px-4 py-2 bg-blue-600 hover:bg-blue-500 rounded-md text-white font-semibold text-sm focus:outline-none focus:ring-2 focus:ring-blue-400"
+                aria-label="Preview live demo"
+              >
+                Preview
+              </a>
+            </div>
           </div>
 
-          <!-- Card 4: Java -->
-          <div
-            class="bg-slate-800 text-white p-8 rounded-xl shadow-lg flex flex-col items-center space-y-4 
-                   transform transition duration-300 ease-out hover:-translate-y-3 hover:scale-105 hover:shadow-2xl"
+        <!-- Card 6: AI HEALTHCARE -->
+        <div
+            class="bg-slate-800 text-white p-6 rounded-xl shadow-lg flex flex-col items-stretch space-y-4 w-full h-full justify-between
+                   transition-shadow duration-200 ease-in-out hover:shadow-2xl"
+            role="article"
+            aria-labelledby="html-card-title"
           >
-            <img class="w-24 h-24 select-none" src="./assets/logos/java.png" alt="Java icon" draggable="false" />
-            <h2 class="text-2xl font-bold">Java</h2>
-            <p class="text-center text-gray-300">
-              Java is a powerful, object-oriented language widely used for enterprise applications, Android development, and backend systems.
+            <img
+              class="w-20 h-20 object-contain rounded-full bg-slate-900 p-2"
+              src="./assets/logos/HEALTHCARE.jpg"
+              draggable="false"
+            />
+
+            <h2 id="html-card-title" class="text-2xl font-semibold text-center">HEALTHCARE AI</h2>
+
+            <p class="text-center text-gray-300 text-sm leading-relaxed">
+              HEALTHCARE AI is a web-based application designed to assist healthcare professionals in diagnosing and treating patients using advanced AI algorithms.
             </p>
+
+            <!-- Action buttons -->
+            <div class="w-full flex flex-col sm:flex-row gap-3 mt-auto">
+              <!-- View Source Code -->
+              <a
+                href=""
+                class="flex-1 text-center px-4 py-2 border border-blue-500 bg-transparent hover:bg-blue-600 hover:text-white rounded-md text-blue-100 font-semibold text-sm focus:outline-none focus:ring-2 focus:ring-blue-400"
+                aria-label="View source code on GitHub"
+              >
+                Source Code
+              </a>
+
+              <!-- Preview -->
+              <a
+                href=""
+                class="flex-1 text-center px-4 py-2 bg-blue-600 hover:bg-blue-500 rounded-md text-white font-semibold text-sm focus:outline-none focus:ring-2 focus:ring-blue-400"
+                aria-label="Preview live demo">
+                Preview
+              </a>
+            </div>
           </div>
 
-          <!-- Card 5: Python -->
-          <div
-            class="bg-slate-800 text-white p-8 rounded-xl shadow-lg flex flex-col items-center space-y-4 
-                   transform transition duration-300 ease-out hover:-translate-y-3 hover:scale-105 hover:shadow-2xl"
-          >
-            <img class="w-24 h-24 select-none" src="./assets/logos/python.png" alt="Python icon" draggable="false" />
-            <h2 class="text-2xl font-bold">Python</h2>
-            <p class="text-center text-gray-300">
-              Python is a versatile language known for simplicity. It is widely used in AI, data science, web apps, and automation.
-            </p>
-          </div>
+          
 
-          <!-- Card 6: Tailwind CSS -->
-          <div
-            class="bg-slate-800 text-white p-8 rounded-xl shadow-lg flex flex-col items-center space-y-4 
-                   transform transition duration-300 ease-out hover:-translate-y-3 hover:scale-105 hover:shadow-2xl"
-          >
-            <img class="w-24 h-24 select-none" src="./assets/logos/tailwind.png" alt="Tailwind CSS icon" draggable="false" />
-            <h2 class="text-2xl font-bold">Tailwind CSS</h2>
-            <p class="text-center text-gray-300">
-              Tailwind CSS is a utility-first framework that speeds up styling with pre-built classes for responsive, modern design.
-            </p>
-          </div>
-
-          <!-- Card 7: Bootstrap 5 -->
-          <div
-            class="bg-slate-800 text-white p-8 rounded-xl shadow-lg flex flex-col items-center space-y-4 
-                   transform transition duration-300 ease-out hover:-translate-y-3 hover:scale-105 hover:shadow-2xl"
-          >
-            <img class="w-24 h-24 select-none" src="./assets/logos/bootstrap.png" alt="Bootstrap icon" draggable="false" />
-            <h2 class="text-2xl font-bold">Bootstrap 5</h2>
-            <p class="text-center text-gray-300">
-              Bootstrap 5 is a CSS framework providing responsive grids, components, and utilities to quickly build modern websites.
-            </p>
-          </div>
-
-          <!-- Card 8: React -->
-          <div
-            class="bg-slate-800 text-white p-8 rounded-xl shadow-lg flex flex-col items-center space-y-4 
-                   transform transition duration-300 ease-out hover:-translate-y-3 hover:scale-105 hover:shadow-3xl"
-          >
-            <img class="w-24 h-24 select-none" src="./assets/logos/react.png" alt="React icon" draggable="false" />
-            <h2 class="text-2xl font-bold">React</h2>
-            <p class="text-center text-gray-300">
-              React is a JavaScript library for building fast and reusable user interfaces using components and a virtual DOM.
-            </p>
-          </div>
-
-          <!-- Card 9: C -->
-          <div
-            class="bg-slate-800 text-white p-8 rounded-xl shadow-lg flex flex-col items-center space-y-4 
-                   transform transition duration-300 ease-out hover:-translate-y-3 hover:scale-105 hover:shadow-2xl"
-          >
-            <img class="w-24 h-24 select-none" src="./assets/logos/c.png" alt="C icon" draggable="false" />
-            <h2 class="text-2xl font-bold">C</h2>
-            <p class="text-center text-gray-300">
-              C is a low-level programming language known for speed and efficiency, often used in system software and operating systems.
-            </p>
-          </div>
 
         </div>
         
@@ -176,6 +346,8 @@
     <script>
       const menuBtn = document.getElementById("menu-btn");
       const navLinks = document.getElementById("nav-links");
+
+      
 
       // Toggle menu on button click
       menuBtn.addEventListener("click", (e) => {

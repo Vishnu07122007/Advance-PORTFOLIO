@@ -1,1 +1,16 @@
 @import "tailwindcss";
+
+/* Skill card responsive min-height */
+.skill-card {
+	min-height: 18rem; /* default for md+ */
+}
+
+/* Reduce min-height on very small screens to prevent tall cards */
+@media (max-width: 639px) {
+	.skill-card {
+		min-height: 10.5rem; /* smaller cards on narrow devices */
+	}
+}
+
+/* Center logos inside their container */
+.logo-container img { display: block; margin: 0 auto; }

@@ -13,8 +13,8 @@
   </head>
   <body class="bg-slate-900">
 
-    <!-- Header -->
-    <header class="flex justify-between items-center bg-black w-full h-16 px-4 sticky top-0 z-50">
+     <!-- Header (unchanged) -->
+  <header class="flex justify-between items-center bg-black w-full h-16 px-4 sticky top-0 z-50">
     <!-- Logo / Name -->
     <div class="text-2xl font-bold text-blue-500">
       <h1>
@@ -49,305 +49,176 @@
       <div class="bg-slate-900 select-none">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
           <h1 class="text-white font-bold md:text-4xl text-2xl flex justify-center p-1 m-6 pb-5">Projects</h1>
+
+          <!-- UNIFIED CARDS GRID -->
           <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 place-items-stretch">
 
-          <!-- Card 1: WAVEROCKERZ -->
-          <div
-            class="bg-slate-800 text-white p-6 rounded-xl shadow-lg flex flex-col items-stretch space-y-4 w-full h-full justify-between
-                   transition-shadow duration-200 ease-in-out hover:shadow-2xl"
-            role="article"
-            aria-labelledby="html-card-title"
-          >
-            <img
-              class="w-20 h-20 object-contain rounded-full bg-slate-900 p-2 mx-auto"
-              src="./assets/logos/Waverockerz logo.png"
-              alt="WaveRockerz logo"
-              draggable="false"
-            />
+            <!-- Card: WaveRockerz (Spotify Clone) -->
+            <article class="bg-slate-800 text-white p-6 rounded-2xl shadow-lg border border-slate-700 h-full flex flex-col justify-between">
+              <div>
+                <img class="w-20 h-20 object-contain rounded-full bg-slate-900 p-2 mx-auto select-none"
+                     src="./assets/logos/Waverockerz logo.png" alt="WaveRockerz logo" draggable="false" />
+                <h2 class="mt-4 text-2xl font-semibold text-center text-white">WaveRockerz</h2>
+                <p class="mt-2 text-center text-[#E2E8F0] text-sm leading-relaxed">
+                  A Spotify-like UI clone with an alternate layout and styling.
+                </p>
+              </div>
+              <div class="w-full flex flex-col sm:flex-row gap-3 mt-5">
+                <a href="https://github.com/Vishnu07122007/Spotify-Clone"
+                   target="_blank" rel="noopener noreferrer"
+                   class="flex-1 text-center px-4 py-2 rounded-md border border-blue-500 text-blue-400 hover:bg-blue-500 hover:text-white font-semibold text-sm focus:outline-none focus:ring-2 focus:ring-blue-400">
+                  Source Code
+                </a>
+                <a href="https://vishnu07122007.github.io/Spotify-Clone/"
+                   target="_blank" rel="noopener noreferrer"
+                   class="flex-1 text-center px-4 py-2 rounded-md bg-blue-600 hover:bg-blue-500 text-white font-semibold text-sm focus:outline-none focus:ring-2 focus:ring-blue-400">
+                  Preview
+                </a>
+              </div>
+            </article>
 
-            <h2 id="html-card-title" class="text-2xl font-semibold text-center">WaveRockerz</h2>
+            <!-- Card: To-Do Website -->
+            <article class="bg-slate-800 text-white p-6 rounded-2xl shadow-lg border border-slate-700 h-full flex flex-col justify-between">
+              <div>
+                <img class="w-20 h-20 object-contain rounded-full bg-slate-900 p-2 mx-auto select-none"
+                     src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRueyFd0JlPh8_z-gFk4ga8PI-DueWsZIDwaE0_iu1oOm8NI3W9eoQ_rBLWJNY-SE_LxlQ&usqp=CAU"
+                     alt="To-Do Website logo" draggable="false" />
+                <h2 class="mt-4 text-2xl font-semibold text-center text-white">To-Do Website</h2>
+                <p class="mt-2 text-center text-[#E2E8F0] text-sm leading-relaxed">
+                  Task manager built with HTML, CSS & JavaScript. Clean layout, intuitive UX.
+                </p>
+              </div>
+              <div class="w-full flex flex-col sm:flex-row gap-3 mt-5">
+                <a href="https://github.com/Vishnu07122007/Advance-To-Do-Website"
+                   target="_blank" rel="noopener noreferrer"
+                   class="flex-1 text-center px-4 py-2 rounded-md border border-blue-500 text-blue-400 hover:bg-blue-500 hover:text-white font-semibold text-sm focus:outline-none focus:ring-2 focus:ring-blue-400">
+                  Source Code
+                </a>
+                <a href="https://vishnu07122007.github.io/Advance-To-Do-Website/"
+                   target="_blank" rel="noopener noreferrer"
+                   class="flex-1 text-center px-4 py-2 rounded-md bg-blue-600 hover:bg-blue-500 text-white font-semibold text-sm focus:outline-none focus:ring-2 focus:ring-blue-400">
+                  Preview
+                </a>
+              </div>
+            </article>
 
-            <p class="text-center text-gray-300 text-sm leading-relaxed">
-              WAVEROCKERZ is a Spotify-like UI clone built with HTML5, using an alternate layout and styling for a fresh look.
-            </p>
+            <!-- Card: Calculator -->
+            <article class="bg-slate-800 text-white p-6 rounded-2xl shadow-lg border border-slate-700 h-full flex flex-col justify-between">
+              <div>
+                <img class="w-20 h-20 object-contain rounded-full bg-slate-900 p-2 mx-auto select-none"
+                     src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlSKUph_kOUmQ-NrH0QgeD4mqZB85shJUMNQ&s"
+                     alt="Calculator logo" draggable="false" />
+                <h2 class="mt-4 text-2xl font-semibold text-center text-white">Calculator</h2>
+                <p class="mt-2 text-center text-[#E2E8F0] text-sm leading-relaxed">
+                  Web calculator (HTML/CSS/JS) with dual themes (light/dark) & responsive layout.
+                </p>
+              </div>
+              <div class="w-full flex flex-col sm:flex-row gap-3 mt-5">
+                <a href="https://github.com/Vishnu07122007/CodeAlpha_Calculator"
+                   target="_blank" rel="noopener noreferrer"
+                   class="flex-1 text-center px-4 py-2 rounded-md border border-blue-500 text-blue-400 hover:bg-blue-500 hover:text-white font-semibold text-sm focus:outline-none focus:ring-2 focus:ring-blue-400">
+                  Source Code
+                </a>
+                <a href="https://vishnu07122007.github.io/CodeAlpha_Calculator/"
+                   target="_blank" rel="noopener noreferrer"
+                   class="flex-1 text-center px-4 py-2 rounded-md bg-blue-600 hover:bg-blue-500 text-white font-semibold text-sm focus:outline-none focus:ring-2 focus:ring-blue-400">
+                  Preview
+                </a>
+              </div>
+            </article>
 
-            <!-- Action buttons -->
-            <div class="w-full flex flex-col sm:flex-row gap-3 mt-auto">
-              <!-- View Source Code -->
-              <a
-                href="https://github.com/Vishnu07122007/AI-Heaalthcare"
-                target="_blank"
-                rel="noopener noreferrer"
-                 class="flex-1 text-center px-4 py-2 border border-blue-500 bg-transparent hover:bg-blue-600 hover:text-white rounded-md text-blue-100 font-semibold text-sm focus:outline-none focus:ring-2 focus:ring-blue-400"
-                aria-label="View source code on GitHub"
-              >
-                Source Code
-              </a>
+            <!-- Card: Image Gallery -->
+            <article class="bg-slate-800 text-white p-6 rounded-2xl shadow-lg border border-slate-700 h-full flex flex-col justify-between">
+              <div>
+                <img class="w-20 h-20 object-contain rounded-full bg-slate-900 p-2 mx-auto select-none"
+                     src="https://static.vecteezy.com/system/resources/thumbnails/022/187/219/small/landscape-photo-3d-icon-illustration-png.png"
+                     alt="Image Gallery logo" draggable="false" />
+                <h2 class="mt-4 text-2xl font-semibold text-center text-white">Image Gallery</h2>
+                <p class="mt-2 text-center text-[#E2E8F0] text-sm leading-relaxed">
+                  Responsive gallery with smooth interactions using HTML, CSS & JavaScript.
+                </p>
+              </div>
+              <div class="w-full flex flex-col sm:flex-row gap-3 mt-5">
+                <a href="https://github.com/Vishnu07122007/CodeAlpha_Image-Gallery"
+                   target="_blank" rel="noopener noreferrer"
+                   class="flex-1 text-center px-4 py-2 rounded-md border border-blue-500 text-blue-400 hover:bg-blue-500 hover:text-white font-semibold text-sm focus:outline-none focus:ring-2 focus:ring-blue-400">
+                  Source Code
+                </a>
+                <a href="https://vishnu07122007.github.io/CodeAlpha_Image-Gallery/"
+                   target="_blank" rel="noopener noreferrer"
+                   class="flex-1 text-center px-4 py-2 rounded-md bg-blue-600 hover:bg-blue-500 text-white font-semibold text-sm focus:outline-none focus:ring-2 focus:ring-blue-400">
+                  Preview
+                </a>
+              </div>
+            </article>
 
-              <!-- Preview -->
-              <a
-                href="errorpage.html"
-                target="_blank"
-                rel="noopener noreferrer"
-               
-                class="flex-1 text-center px-4 py-2 bg-blue-600 hover:bg-blue-500 rounded-md text-white font-semibold text-sm focus:outline-none focus:ring-2 focus:ring-blue-400"
-                aria-label="Preview live demo"
-              >
-                Preview
-              </a>
-            </div>
+            <!-- Card: Space Shooter -->
+            <article class="bg-slate-800 text-white p-6 rounded-2xl shadow-lg border border-slate-700 h-full flex flex-col justify-between">
+              <div>
+                <img class="w-20 h-20 object-contain rounded-full bg-slate-900 p-2 mx-auto select-none"
+                     src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGG6-BEtUHDhMAqVgXexelAPpexaKxoxS9zNHXLh49UfmMBa07H7rQL9jGGyofZoFhRuI&usqp=CAU"
+                     alt="Space Shooter logo" draggable="false" />
+                <h2 class="mt-4 text-2xl font-semibold text-center text-white">Space Shooter</h2>
+                <p class="mt-2 text-center text-[#E2E8F0] text-sm leading-relaxed">
+                  Simple web shooter built with HTML, CSS & JavaScript.
+                </p>
+              </div>
+              <div class="w-full flex flex-col sm:flex-row gap-3 mt-5">
+                <a href="https://github.com/Vishnu07122007/space-shooter"
+                   target="_blank" rel="noopener noreferrer"
+                   class="flex-1 text-center px-4 py-2 rounded-md border border-blue-500 text-blue-400 hover:bg-blue-500 hover:text-white font-semibold text-sm focus:outline-none focus:ring-2 focus:ring-blue-400">
+                  Source Code
+                </a>
+                <a href="https://vishnu07122007.github.io/space-shooter/"
+                   target="_blank" rel="noopener noreferrer"
+                   class="flex-1 text-center px-4 py-2 rounded-md bg-blue-600 hover:bg-blue-500 text-white font-semibold text-sm focus:outline-none focus:ring-2 focus:ring-blue-400">
+                  Preview
+                </a>
+              </div>
+            </article>
+
+            <!-- Card: Healthcare AI -->
+            <article class="bg-slate-800 text-white p-6 rounded-2xl shadow-lg border border-slate-700 h-full flex flex-col justify-between">
+              <div>
+                <img class="w-20 h-20 object-contain rounded-full bg-slate-900 p-2 mx-auto select-none"
+                     src="./assets/logos/HEALTHCARE.jpg" alt="Healthcare AI logo" draggable="false" />
+                <h2 class="mt-4 text-2xl font-semibold text-center text-white">Healthcare AI</h2>
+                <p class="mt-2 text-center text-[#E2E8F0] text-sm leading-relaxed">
+                  Web assistant exploring healthcare FAQs and simple triage concepts.
+                </p>
+              </div>
+              <div class="w-full flex flex-col sm:flex-row gap-3 mt-5">
+                <a href="https://github.com/Vishnu07122007/AI-Heaalthcare"
+                   target="_blank" rel="noopener noreferrer"
+                   class="flex-1 text-center px-4 py-2 rounded-md border border-blue-500 text-blue-400 hover:bg-blue-500 hover:text-white font-semibold text-sm focus:outline-none focus:ring-2 focus:ring-blue-400">
+                  Source Code
+                </a>
+                <a href="https://github.com/Vishnu07122007/AI-Heaalthcare"
+                   target="_blank" rel="noopener noreferrer"
+                   class="flex-1 text-center px-4 py-2 rounded-md bg-blue-600 hover:bg-blue-500 text-white font-semibold text-sm focus:outline-none focus:ring-2 focus:ring-blue-400">
+                  Preview
+                </a>
+              </div>
+            </article>
+
           </div>
-
-          <!-- Card 2  TO DO WEBSITE -->
-          <div
-            class="bg-slate-800 text-white p-6 rounded-xl shadow-lg flex flex-col items-stretch space-y-4 w-full h-full justify-between
-                   transition-shadow duration-200 ease-in-out hover:shadow-2xl"
-            role="article"
-            aria-labelledby="html-card-title"
-          >
-            <img
-              class="w-20 h-20 object-contain rounded-full bg-slate-900 p-2 mx-auto"
-              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRueyFd0JlPh8_z-gFk4ga8PI-DueWsZIDwaE0_iu1oOm8NI3W9eoQ_rBLWJNY-SE_LxlQ&usqp=CAU"
-              alt="HTML5 logo"
-              draggable="false"
-            />
-
-            <h2 id="html-card-title" class="text-2xl font-semibold text-center">TO DO WEBSITE</h2>
-
-            <p class="text-center text-gray-300 text-sm leading-relaxed">
-              TO DO WEBSITE is a task management application built with HTML5 CSS JavaScript, featuring a clean layout and intuitive design.
-            </p>
-
-            <!-- Action buttons -->
-            <div class="w-full flex flex-col sm:flex-row gap-3 mt-auto">
-              <!-- View Source Code -->
-              <a
-                href="https://github.com/Vishnu07122007/Advance-To-Do-Website"
-                target="_blank"
-                rel="noopener noreferrer"
-                 class="flex-1 text-center px-4 py-2 border border-blue-500 bg-transparent hover:bg-blue-600 hover:text-white rounded-md text-blue-100 font-semibold text-sm focus:outline-none focus:ring-2 focus:ring-blue-400"
-                aria-label="View source code on GitHub"
-              >
-                Source Code
-              </a>
-
-              <!-- Preview -->
-              <a
-                href="https://vishnu07122007.github.io/Advance-To-Do-Website/"
-                target="_blank"
-                rel="noopener noreferrer"
-               
-                class="flex-1 text-center px-4 py-2 bg-blue-600 hover:bg-blue-500 rounded-md text-white font-semibold text-sm focus:outline-none focus:ring-2 focus:ring-blue-400"
-                aria-label="Preview live demo"
-              >
-                Preview
-              </a>
-            </div>
-          </div>
-
-
-            <!-- Card 3:Calculator -->
-          <div
-            class="bg-slate-800 text-white p-6 rounded-xl shadow-lg flex flex-col items-stretch space-y-4 w-full h-full justify-between
-                   transition-shadow duration-200 ease-in-out hover:shadow-2xl"
-            role="article"
-            aria-labelledby="html-card-title"
-          >
-            <img
-              class="w-20 h-20 object-contain rounded-full bg-slate-900 p-2 mx-auto"
-              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlSKUph_kOUmQ-NrH0QgeD4mqZB85shJUMNQ&s"
-              alt="calculator logo"
-              draggable="false"
-            />
-
-            <h2 id="html-card-title" class="text-2xl font-semibold text-center">CALCULATOR</h2>
-
-            <p class="text-center text-gray-300 text-sm leading-relaxed">
-              CALCULATOR is a simple web-based calculator built with HTML5, CSS, and JavaScript, featuring a clean and intuitive design with basic arithmetic functionalities and responsive layout for various devices and also have dual themes (light and dark mode).
-            </p>
-
-            <!-- Action buttons -->
-            <div class="w-full flex flex-col sm:flex-row gap-3 mt-auto">
-              <!-- View Source Code -->
-              <a
-                href="https://github.com/Vishnu07122007/CodeAlpha_Calculator"
-                target="_blank"
-                rel="noopener noreferrer"
-                 class="flex-1 text-center px-4 py-2 border border-blue-500 bg-transparent hover:bg-blue-600 hover:text-white rounded-md text-blue-100 font-semibold text-sm focus:outline-none focus:ring-2 focus:ring-blue-400"
-                aria-label="View source code on GitHub"
-              >
-                Source Code
-              </a>
-
-              <!-- Preview -->
-              <a
-                href=" https://vishnu07122007.github.io/CodeAlpha_Calculator/"
-                target="_blank"
-                rel="noopener noreferrer"
-               
-                class="flex-1 text-center px-4 py-2 bg-blue-600 hover:bg-blue-500 rounded-md text-white font-semibold text-sm focus:outline-none focus:ring-2 focus:ring-blue-400"
-                aria-label="Preview live demo"
-              >
-                Preview
-              </a>
-            </div>
-          </div>
-           <!-- Card 4: Image Gallery -->
-        <div
-            class="bg-slate-800 text-white p-6 rounded-xl shadow-lg flex flex-col items-stretch space-y-4 w-full h-full justify-between
-                   transition-shadow duration-200 ease-in-out hover:shadow-2xl"
-            role="article"
-            aria-labelledby="html-card-title"
-          >
-            <img
-              class="w-20 h-20 object-contain rounded-full bg-slate-900 p-2 mx-auto"
-              src="https://static.vecteezy.com/system/resources/thumbnails/022/187/219/small/landscape-photo-3d-icon-illustration-png.png"
-              alt="Image Gallery logo"
-              draggable="false"
-            />
-
-            <h2 id="html-card-title" class="text-2xl font-semibold text-center">Image Gallery</h2>
-
-            <p class="text-center text-gray-300 text-sm leading-relaxed">
-              Image Gallery is a simple web-based image gallery built with HTML5, CSS, and JavaScript, featuring a clean and intuitive design with basic image viewing functionalities and responsive layout for various devices.
-            </p>
-
-            <!-- Action buttons -->
-            <div class="w-full flex flex-col sm:flex-row gap-3 mt-auto">
-              <!-- View Source Code -->
-              <a
-                href="https://github.com/Vishnu07122007/CodeAlpha_Image-Gallery"
-                target="_blank"
-                rel="noopener noreferrer"
-                 class="flex-1 text-center px-4 py-2 border border-blue-500 bg-transparent hover:bg-blue-600 hover:text-white rounded-md text-blue-100 font-semibold text-sm focus:outline-none focus:ring-2 focus:ring-blue-400"
-                aria-label="View source code on GitHub"
-              >
-                Source Code
-              </a>
-
-              <!-- Preview -->
-              <a
-                href="https://vishnu07122007.github.io/CodeAlpha_Image-Gallery/"
-                target="_blank"
-                rel="noopener noreferrer"
-                
-                class="flex-1 text-center px-4 py-2 bg-blue-600 hover:bg-blue-500 rounded-md text-white font-semibold text-sm focus:outline-none focus:ring-2 focus:ring-blue-400"
-                aria-label="Preview live demo"
-              >
-                Preview
-              </a>
-            </div>
-          </div>
-           <!-- Card 5: Space Shooter -->
-       <div
-       class="bg-slate-800 text-white p-6 rounded-xl shadow-lg flex flex-col items-stretch space-y-4 w-full h-full justify-between
-                   transition-shadow duration-200 ease-in-out hover:shadow-2xl"
-            role="article"
-            aria-labelledby="html-card-title"
-          >
-            <img
-              class="w-20 h-20 object-contain rounded-full bg-slate-900 p-2 mx-auto"
-              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGG6-BEtUHDhMAqVgXexelAPpexaKxoxS9zNHXLh49UfmMBa07H7rQL9jGGyofZoFhRuI&usqp=CAU"
-              alt="Space Shooter logo"
-              draggable="false"
-            />
-
-            <h2 id="html-card-title" class="text-2xl font-semibold text-center">Space Shooter</h2>
-
-            <p class="text-center text-gray-300 text-sm leading-relaxed">
-              Space Shooter is a simple web-based game built with HTML5, CSS, and JavaScript, featuring a clean and intuitive design with basic shooting functionalities.
-            </p>
-
-            <!-- Action buttons -->
-            <div class="w-full flex flex-col sm:flex-row gap-3 mt-auto">
-              <!-- View Source Code -->
-              <a
-                href="https://github.com/Vishnu07122007/space-shooter"
-                target="_blank"
-                rel="noopener noreferrer"
-                 class="flex-1 text-center px-4 py-2 border border-blue-500 bg-transparent hover:bg-blue-600 hover:text-white rounded-md text-blue-100 font-semibold text-sm focus:outline-none focus:ring-2 focus:ring-blue-400"
-                aria-label="View source code on GitHub"
-              >
-                Source Code
-              </a>
-
-              <!-- Preview -->
-              <a
-                href=" https://vishnu07122007.github.io/space-shooter/"
-                target="_blank"
-                rel="noopener noreferrer"
-               
-                class="flex-1 text-center px-4 py-2 bg-blue-600 hover:bg-blue-500 rounded-md text-white font-semibold text-sm focus:outline-none focus:ring-2 focus:ring-blue-400"
-                aria-label="Preview live demo"
-              >
-                Preview
-              </a>
-            </div>
-          </div>
-
-        <!-- Card 6: AI HEALTHCARE -->
-        <div
-            class="bg-slate-800 text-white p-6 rounded-xl shadow-lg flex flex-col items-stretch space-y-4 w-full h-full justify-between
-                   transition-shadow duration-200 ease-in-out hover:shadow-2xl"
-            role="article"
-            aria-labelledby="html-card-title"
-          >
-            <img
-              class="w-20 h-20 object-contain rounded-full bg-slate-900 p-2"
-              src="./assets/logos/HEALTHCARE.jpg"
-              draggable="false"
-            />
-
-            <h2 id="html-card-title" class="text-2xl font-semibold text-center">HEALTHCARE AI</h2>
-
-            <p class="text-center text-gray-300 text-sm leading-relaxed">
-              HEALTHCARE AI is a web-based application designed to assist healthcare professionals in diagnosing and treating patients using advanced AI algorithms.
-            </p>
-
-            <!-- Action buttons -->
-            <div class="w-full flex flex-col sm:flex-row gap-3 mt-auto">
-              <!-- View Source Code -->
-              <a
-                href=""
-                class="flex-1 text-center px-4 py-2 border border-blue-500 bg-transparent hover:bg-blue-600 hover:text-white rounded-md text-blue-100 font-semibold text-sm focus:outline-none focus:ring-2 focus:ring-blue-400"
-                aria-label="View source code on GitHub"
-              >
-                Source Code
-              </a>
-
-              <!-- Preview -->
-              <a
-                href=""
-                class="flex-1 text-center px-4 py-2 bg-blue-600 hover:bg-blue-500 rounded-md text-white font-semibold text-sm focus:outline-none focus:ring-2 focus:ring-blue-400"
-                aria-label="Preview live demo">
-                Preview
-              </a>
-            </div>
-          </div>
-
-          
-
+          <!-- /UNIFIED CARDS GRID -->
 
         </div>
-        
       </div>
-      
     </main>
-     <!-- Footer -->
-<footer class="bg-black text-white text-center w-full h-16 flex items-center justify-center mt-8 border-t-4 border-blue-500">
-  <div class="max-w-6xl mx-auto px-4">
-    &copy; 2025 All Rights Reserved | Vishnu Dayal Kashaudhan
-  </div>
-</footer>
 
-
+    <!-- Footer -->
+    <footer class="bg-black text-white text-center w-full h-16 flex items-center justify-center mt-8 border-t-4 border-blue-500">
+      <div class="max-w-6xl mx-auto px-4">
+        &copy; 2025 All Rights Reserved | Vishnu Dayal Kashaudhan
+      </div>
+    </footer>
 
     <!-- JavaScript for Mobile Menu -->
     <script>
       const menuBtn = document.getElementById("menu-btn");
       const navLinks = document.getElementById("nav-links");
-
-      
 
       // Toggle menu on button click
       menuBtn.addEventListener("click", (e) => {

@@ -2,229 +2,236 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Vishnu PORTFOLIO</title>
 
-    <link
-      href="https://unpkg.com/tailwindcss@1.9.6/dist/tailwind.min.css"
-      rel="stylesheet"
-    />
-    <link href="./output.css" rel="stylesheet" />
+    <!-- Tailwind ONLY (no custom <style>) -->
+    <!-- If you're not building locally, this CDN is a safe drop-in. -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Optional: tune Tailwind theme at runtime (keeps file CSS-free) -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                50: '#eff6ff', 100: '#dbeafe', 200: '#bfdbfe', 300: '#93c5fd', 400: '#60a5fa', 500: '#3b82f6', 600: '#2563eb', 700: '#1d4ed8', 800: '#1e40af', 900: '#1e3a8a'
+              }
+            }
+          }
+        }
+      }
+    </script>
   </head>
   <body class="bg-slate-900">
 
-   <!-- Header -->
-    <header class="flex justify-between items-center bg-black w-full h-16 px-4 sticky top-0 z-50">
-    <!-- Logo / Name -->
-    <div class="text-2xl font-bold text-blue-500">
-      <h1>
-        VISHNU DAYAL
-        <span class=""></span>
-        <span class="hidden lg:inline">KASHAUDHAN</span>
-      </h1>
-    </div>
+    <!-- Header -->
+    <header class="flex justify-between items-center bg-black w-full h-16 px-4 sticky top-0 z-50 border-b border-slate-800/60">
+      <div class="text-2xl font-bold text-brand-400">
+        <h1>
+          VISHNU DAYAL <span class="hidden lg:inline">KASHAUDHAN</span>
+        </h1>
+      </div>
 
-    <!-- Navigation Menu -->
-    <nav>
-      <ul id="nav-links" class="hidden md:flex flex-col md:flex-row gap-2 px-3 text-white font-medium absolute md:static top-16 left-0 bg-black w-full md:w-auto">
-        <a class="block px-4 py-2" href="index.html">Home</a>
-        <a class="block px-4 py-2" href="about.html">About</a>
-        <a class="block px-4 py-2" href="skills.html">Skills</a>
-        <a class="block px-4 py-2" href="projects.html">Project</a>
-        <a class="block px-4 py-2" href="certificates.html">Certificates</a>
-        <a class="block px-4 py-2" href="contacts.html">Contact</a>
-      </ul>
-    </nav>
+      <nav>
+        <ul id="nav-links" class="hidden md:flex flex-col md:flex-row gap-2 px-3 text-white font-medium absolute md:static top-16 left-0 bg-black w-full md:w-auto">
+          <a class="block px-4 py-2 hover:text-brand-400" href="index.html">Home</a>
+          <a class="block px-4 py-2 hover:text-brand-400" href="about.html">About</a>
+          <a class="block px-4 py-2 hover:text-brand-400" href="skills.html">Skills</a>
+          <a class="block px-4 py-2 hover:text-brand-400" href="projects.html">Project</a>
+          <a class="block px-4 py-2 hover:text-brand-400" href="certificates.html">Certificates</a>
+          <a class="block px-4 py-2 hover:text-brand-400" href="contacts.html">Contact</a>
+        </ul>
+      </nav>
 
-    <!-- Hamburger Menu (Mobile) -->
-    <div id="menu-btn" class="md:hidden flex flex-col gap-1 cursor-pointer">
-      <span class="block w-6 h-0.5 bg-white"></span>
-      <span class="block w-6 h-0.5 bg-white"></span>
-      <span class="block w-6 h-0.5 bg-white"></span>
-    </div>
-  </header>
+      <button id="menu-btn" aria-label="Open menu" class="md:hidden flex flex-col gap-1 cursor-pointer">
+        <span class="block w-6 h-0.5 bg-white"></span>
+        <span class="block w-6 h-0.5 bg-white"></span>
+        <span class="block w-6 h-0.5 bg-white"></span>
+      </button>
+    </header>
 
     <!-- Main Content -->
     <main>
-      <div class="bg-slate-900 p-5 select-none">
-        <h1 class="text-white font-bold md:text-4xl text-2xl flex justify-center p-1 m-6 pb-5">About Me </h1>
-        <div class="grid grid-cols-1 sm:grid-cols-1 lg:grid-cols-1 place-items-stretch ">
+      <section class="px-5 md:px-8 lg:px-10 py-8 md:py-12 select-none text-base md:text-lg leading-7 md:leading-8 text-slate-300">
+        <div class="max-w-6xl mx-auto">
+          <header class="text-center">
+            <h1 class="font-extrabold text-3xl md:text-5xl tracking-tight text-white">About Me</h1>
+            <p class="mt-3 text-base md:text-lg text-slate-300">CSE (AIML) student • Frontend‑first developer • Lucknow</p>
+          </header>
 
-          <!-- Card 1: HTML 5 -->
-            <div class="w-full max-w-5xl mx-auto grid gap-6 md:grid-cols-3 items-start">
+          <div class="mt-10 grid grid-cols-1 lg:grid-cols-3 gap-6 lg:gap-8">
+            <!-- Left column -->
+            <aside class="lg:col-span-1">
+              <div class="bg-slate-800 rounded-2xl shadow-lg border border-slate-700">
+                <div class="p-6">
+                  <div class="flex flex-col items-center text-center">
+                    <img src="./assets/profile.jpg" alt="Vishnu Dayal Kashaudhan" class="w-28 h-28 rounded-full object-cover border-2 border-brand-500" draggable="false" />
+                    <h2 class="mt-4 text-white text-2xl md:text-3xl font-bold">Vishnu Dayal Kashaudhan</h2>
+                    <p class="text-slate-300 text-sm md:text-base">B.Tech CSE (AI & ML) — BBDITM College, Lucknow</p>
 
-            <!-- Profile Card -->
-            <div
-              class="col-span-1 bg-slate-800 text-white p-6 rounded-xl shadow-lg flex flex-col items-center space-y-4
-                 transform transition duration-300 ease-out hover:-translate-y-2 hover:scale-102"
-            >
-              <img class="w-28 h-28 rounded-full object-cover select-none" src="./assets/profile.jpg" alt="Vishnu Dayal Kashaudhan" draggable="false" />
-              <h2 class="text-xl font-bold text-center">Vishnu Dayal Kashaudhan</h2>
-              <p class="text-sm text-gray-300 text-center">Programmer & Student</p>
+                    <p class="mt-4 text-slate-300 text-sm md:text-base leading-relaxed max-w-md">I build clean, fast, responsive UIs and I’m growing skills in backend & ML. I like shipping small features often.</p>
 
-              <p class="text-center text-gray-300 text-sm">
-              I'm a passionate programmer and a dedicated student building web apps and learning modern technologies.
-              </p>
+                    <!-- Buttons -->
+                    <div class="mt-6 grid w-full gap-3 sm:grid-cols-2">
+                      <a href="assets/resume/VISHNU DAYAL KASHAUDHAN RESUME.pdf" download="Vishnu Dayal-Resume"
+                        class="group flex items-center justify-center gap-2 rounded-xl border border-brand-500 bg-slate-900 text-brand-300 hover:bg-brand-600 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500/60 px-4 py-2.5 font-semibold transition-all duration-300 shadow-md hover:shadow-brand-500/30">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 transition-transform duration-300 group-hover:-translate-y-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5m0 0l5-5m-5 5V4" />
+                        </svg>
+                        <span>Download Resume</span>
+                      </a>
 
-              <div class="w-full flex flex-col sm:flex-row gap-2">
-              <a href="./resume.pdf" class="text-center w-full bg-blue-500 hover:bg-blue-600 text-white px-4 py-2 rounded">Download Resume</a>
-              <a href="projects.html" class="text-center w-full bg-transparent border border-blue-500 hover:bg-blue-500 hover:text-white text-blue-500 px-4 py-2 rounded">View Projects</a>
+                      <a href="projects.html"
+                        class="group flex items-center justify-center gap-2 rounded-xl bg-brand-600 text-white hover:bg-brand-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500/60 px-4 py-2.5 font-semibold transition-all duration-300 shadow-md hover:shadow-brand-500/30">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
+                        </svg>
+                        <span>View Projects</span>
+                      </a>
+                    </div>
+
+                    <div class="mt-4 flex flex-wrap items-center justify-center gap-3 text-sm">
+                      <a href="mailto:vishnudayalkashaudhan@gmail.com" class="text-brand-300 underline underline-offset-4 hover:decoration-2">Email</a>
+                      <span class="text-slate-500">•</span>
+                      <a href="https://linkedin.com/comm/mynetwork/discovery-see-all?usecase=PEOPLE_FOLLOWS&followMember=vishnu-dayal" target="_blank" rel="noopener" class="text-brand-300 underline underline-offset-4 hover:decoration-2">LinkedIn</a>
+                      <span class="text-slate-500">•</span>
+                      <a href="https://github.com/Vishnu07122007" target="_blank" rel="noopener" class="text-brand-300 underline underline-offset-4 hover:decoration-2">GitHub</a>
+                    </div>
+                  </div>
+                </div>
               </div>
+
+              <!-- Quick Stats -->
+              <div class="mt-6 grid grid-cols-2 gap-4">
+                <div class="bg-slate-800 rounded-xl border border-slate-700 p-4 text-center">
+                  <p class="text-slate-400 text-xs">Class 10 (2020–21)</p>
+                  <p class="text-white text-2xl font-bold mt-1">75.5%</p>
+                </div>
+                <div class="bg-slate-800 rounded-xl border border-slate-700 p-4 text-center">
+                  <p class="text-slate-400 text-xs">Class 12 (2022–23)</p>
+                  <p class="text-white text-2xl font-bold mt-1">68.4%</p>
+                </div>
+              </div>
+            </aside>
+
+            <!-- Right column -->
+            <div class="lg:col-span-2 grid gap-6">
+              <section class="bg-slate-800 rounded-2xl shadow-lg border border-slate-700">
+                <div class="p-6 md:p-7">
+                  <h3 class="text-2xl font-semibold text-white">Overview</h3>
+                  <p class="mt-3 text-slate-300 text-base leading-relaxed">I focus on component‑driven, responsive UI with attention to accessibility and performance. Comfortable with Git and project workflows; exploring APIs, basic DevOps, and AI/ML. I like clear structure, readable code, and shipping frequently.</p>
+                </div>
+              </section>
+
+              <section class="bg-slate-800 rounded-2xl shadow-lg border border-slate-700">
+                <div class="p-6 md:p-7">
+                  <h3 class="text-2xl font-semibold text-white">Education</h3>
+                  <div class="mt-4 space-y-3 text-slate-300 text-base">
+                    <div>
+                      <p class="text-white font-semibold">B.Tech — Computer Science & Engineering (AI & ML)</p>
+                      <p>BBDITM College, Lucknow • 2023–2027 (expected)</p>
+                    </div>
+                    <div class="grid gap-3 sm:grid-cols-2">
+                      <div class="bg-slate-900 rounded-xl p-4 border border-slate-700">
+                        <p class="text-white font-medium">Class 12</p>
+                        <p>2022–23 • <span class="font-semibold text-brand-300">68.4%</span></p>
+                      </div>
+                      <div class="bg-slate-900 rounded-xl p-4 border border-slate-700">
+                        <p class="text-white font-medium">Class 10</p>
+                        <p>2020–21 • <span class="font-semibold text-brand-300">75.5%</span></p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </section>
+
+              <section class="bg-slate-800 rounded-2xl shadow-lg border border-slate-700">
+                <div class="p-6 md:p-7">
+                  <div class="flex items-center justify-between flex-wrap gap-3">
+                    <h3 class="text-2xl font-semibold text-white">Projects</h3>
+                    <a href="projects.html" class="text-brand-300 hover:underline text-sm">See all</a>
+                  </div>
+
+                  <div class="mt-5 grid gap-5 md:grid-cols-2">
+                    <article class="rounded-xl border border-slate-700 bg-slate-900 p-5">
+                      <h4 class="text-white font-semibold text-lg">Waverockerz</h4>
+                      <p class="mt-2 text-slate-300 text-sm">Personal project (details coming soon). Focus on UI and responsiveness.</p>
+                      <div class="mt-3 flex flex-wrap gap-2 text-xs">
+                        <span class="px-2 py-1 rounded bg-slate-500 border border-slate-700">HTML</span>
+                        <span class="px-2 py-1 rounded bg-slate-500 border border-slate-700">CSS</span>
+                        <span class="px-2 py-1 rounded bg-slate-500 border border-slate-700">JS</span>
+                      </div>
+                    </article>
+
+                    <article class="rounded-xl border border-slate-700 bg-slate-900 p-5">
+                      <h4 class="text-white font-semibold text-lg">To‑Do Website</h4>
+                      <p class="mt-2 text-slate-300 text-sm">Task manager with clean UI, local storage, and responsive layout.</p>
+                      <div class="mt-3 flex flex-wrap gap-2 text-xs">
+                        <span class="px-2 py-1 rounded bg-slate-500 border border-slate-700">HTML</span>
+                        <span class="px-2 py-1 rounded bg-slate-500 border border-slate-700">Tailwind CSS</span>
+                        <span class="px-2 py-1 rounded bg-slate-500 border border-slate-700">JavaScript</span>
+                      </div>
+                    </article>
+
+                    <article class="md:col-span-2 rounded-xl border border-slate-700 bg-slate-900 p-5">
+                      <h4 class="text-white font-semibold text-lg">Healthcare AI</h4>
+                      <p class="mt-2 text-slate-300 text-sm">Academic chatbot/assistant for basic healthcare FAQs and triage ideas.</p>
+                      <div class="mt-3 flex flex-wrap gap-2 text-xs">
+                        <span class="px-2 py-1 rounded bg-slate-500 border border-slate-700">HTML</span>
+                        <span class="px-2 py-1 rounded bg-slate-500 border border-slate-700">CSS</span>
+                        <span class="px-2 py-1 rounded bg-slate-500 border border-slate-700">JS</span>
+                      </div>
+                    </article>
+                  </div>
+                </div>
+              </section>
+
+              <section class="bg-slate-800 rounded-2xl shadow-lg border border-slate-700">
+                <div class="p-6 md:p-7">
+                  <h3 class="text-2xl font-semibold text-white">Achievements</h3>
+                  <ul class="mt-4 list-disc list-inside text-slate-300 text-base">
+                    <li>Completed CodeAlpha Internship</li>
+                  </ul>
+                </div>
+              </section>
+
+              <section class="bg-slate-800 rounded-2xl shadow-lg border border-slate-700">
+                <div class="p-6 md:p-7">
+                  <h3 class="text-2xl font-semibold text-white">Hobbies & Interests</h3>
+                  <div class="mt-3 flex flex-wrap gap-2 text-sm">
+                    <span class="px-3 py-1 rounded bg-slate-500 border border-slate-700">Coding</span>
+                    <span class="px-3 py-1 rounded bg-slate-500 border border-slate-700">Design</span>
+                    <span class="px-3 py-1 rounded bg-slate-500 border border-slate-700">Tech</span>
+                    <span class="px-3 py-1 rounded bg-slate-500 border border-slate-700">Photography</span>
+                  </div>
+                </div>
+              </section>
             </div>
-
-            <!-- About, Education, Projects, Achievements, Timeline, Hobbies -->
-            <div class="col-span-2 bg-slate-800 text-white p-6 rounded-xl shadow-lg space-y-6">
-
-              <!-- About Me (expanded) -->
-              <section>
-              <h3 class="text-lg font-semibold mb-2">About Me</h3>
-              <p class="text-gray-300 leading-relaxed">
-                I am a focused programmer and student building user-friendly web applications with an emphasis on clean UI,
-                accessibility, and performance. My workflow balances rapid prototyping with disciplined engineering: planning,
-                testing, and iterative improvements. I take projects from idea to deployment and enjoy collaborating on open-source
-                initiatives and team-based coursework.
-              </p>
-              <ul class="mt-3 text-gray-300 list-inside list-disc text-sm space-y-1">
-                <li>Prefers component-driven development and responsive design.</li>
-                <li>Familiar with version control, basic CI/CD, and deployment workflows.</li>
-                <li>Curious about backend integration, APIs, and DevOps fundamentals.</li>
-              </ul>
-              </section>
-
-              <!-- Education -->
-              <section>
-              <h3 class="text-lg font-semibold mb-2">Education</h3>
-              <div class="text-gray-300 text-sm space-y-2">
-                <div>
-                <p class="font-medium">Bachelor's Degree (in progress)</p>
-                <p>Computer Science — Your University Name</p>
-                <p class="mt-1 text-xs">Expected graduation: 2026</p>
-                </div>
-                <div>
-                <p class="font-medium">Relevant Coursework</p>
-                <p class="text-xs">Data Structures, Algorithms, Web Development, Databases, Operating Systems</p>
-                </div>
-              </div>
-              </section>
-
-              <!-- Projects & Experience (detailed) -->
-              <section>
-              <h3 class="text-lg font-semibold mb-2">Projects & Experience</h3>
-              <div class="text-gray-300 text-sm space-y-3">
-                <article>
-                <h4 class="font-medium">Portfolio Website</h4>
-                <p class="text-xs">A responsive portfolio built with HTML, Tailwind CSS, and vanilla JS. Deployed on GitHub Pages.</p>
-                <p class="mt-1"><a href="projects.html#portfolio" class="text-blue-400 hover:underline">View details</a></p>
-                </article>
-
-                <article>
-                <h4 class="font-medium">CRUD App with REST API</h4>
-                <p class="text-xs">Full-stack student project using Node.js/Express and a lightweight frontend. Implemented authentication and persistent data storage.</p>
-                <p class="mt-1"><a href="projects.html#crud-app" class="text-blue-400 hover:underline">View details</a></p>
-                </article>
-
-                <article>
-                <h4 class="font-medium">Open-source Contributions</h4>
-                <p class="text-xs">Contributed fixes and documentation improvements to community repositories. Focused on readability and tests.</p>
-                <p class="mt-1"><a href="https://github.com/" target="_blank" rel="noopener" class="text-blue-400 hover:underline">GitHub profile</a></p>
-                </article>
-              </div>
-              </section>
-
-              <!-- Achievements & Certifications -->
-              <section>
-              <h3 class="text-lg font-semibold mb-2">Achievements & Certifications</h3>
-              <ul class="list-disc list-inside text-gray-300 text-sm space-y-1">
-                <li>Dean's list / academic recognition (example)</li>
-                <li>Completed online courses on modern web development (see certificates)</li>
-                <li><a href="certificates.html" class="text-blue-400 hover:underline">View full certificate list</a></li>
-              </ul>
-              </section>
-
-              <!-- Roadmap / Goals -->
-              <section>
-              <h3 class="text-lg font-semibold mb-2">Current Goals & Roadmap</h3>
-              <ol class="list-decimal list-inside text-gray-300 text-sm space-y-1">
-                <li>Deepen knowledge of backend systems and databases.</li>
-                <li>Learn TypeScript and advanced React patterns.</li>
-                <li>Contribute more to open-source and build production-grade projects.</li>
-              </ol>
-              </section>
-
-              <!-- Timeline -->
-              <section>
-              <h3 class="text-lg font-semibold mb-2">Timeline</h3>
-              <div class="text-gray-300 text-sm space-y-2">
-                <div class="flex items-start gap-3">
-                <span class="text-xs text-slate-400 w-16">2022</span>
-                <p>Started university studies and basic web projects.</p>
-                </div>
-                <div class="flex items-start gap-3">
-                <span class="text-xs text-slate-400 w-16">2023</span>
-                <p>Completed multiple course projects and learned modern frontend tooling.</p>
-                </div>
-                <div class="flex items-start gap-3">
-                <span class="text-xs text-slate-400 w-16">2024–</span>
-                <p>Working on more advanced full-stack projects and open-source contributions.</p>
-                </div>
-              </div>
-              </section>
-
-              <!-- Hobbies & Interests -->
-              <section>
-              <h3 class="text-lg font-semibold mb-2">Hobbies & Interests</h3>
-              <p class="text-gray-300 text-sm">Coding challenges, reading about software architecture, UI design, photography, and learning new languages.</p>
-              <div class="mt-3 flex gap-3">
-                <a href="https://www.linkedin.com/" target="_blank" rel="noopener" class="text-sm bg-white/10 px-3 py-1 rounded hover:bg-white/20">LinkedIn</a>
-                <a href="https://github.com/" target="_blank" rel="noopener" class="text-sm bg-white/10 px-3 py-1 rounded hover:bg-white/20">GitHub</a>
-                <a href="projects.html" class="text-sm bg-white/10 px-3 py-1 rounded hover:bg-white/20">Projects</a>
-              </div>
-              </section>
-
-              <!-- Languages & Availability -->
-              <section class="pt-2 border-t border-slate-700">
-              <h3 class="text-lg font-semibold mb-2">Languages & Availability</h3>
-              <p class="text-gray-300 text-sm">Languages: English (fluent), [Other languages]</p>
-              <p class="text-gray-300 text-sm mt-1">Availability: Open to internships, student collaborations, and project-based work. See resume for details.</p>
-              </section>
-
-            </div>
-
-
+          </div>
         </div>
-      </div>
+      </section>
     </main>
-<!-- Footer -->
-<footer class="bg-black text-white text-center w-full h-16 flex items-center justify-center mt-8 border-t-4 border-blue-500">
-  <div class="max-w-6xl mx-auto px-4">
-    &copy; 2025 All Rights Reserved | Vishnu Dayal Kashaudhan
-  </div>
-</footer>
 
+    <footer class="bg-black text-white text-center w-full h-16 flex items-center justify-center mt-8 border-t-4 border-brand-500">
+      <div class="max-w-6xl mx-auto px-4">&copy; 2025 All Rights Reserved | Vishnu Dayal Kashaudhan</div>
+    </footer>
 
-
-    <!-- JavaScript for Mobile Menu -->
+    <!-- Mobile menu script -->
     <script>
-      const menuBtn = document.getElementById("menu-btn");
-      const navLinks = document.getElementById("nav-links");
-
-      // Toggle menu on button click
-      menuBtn.addEventListener("click", (e) => {
+      const menuBtn = document.getElementById('menu-btn');
+      const navLinks = document.getElementById('nav-links');
+      menuBtn.addEventListener('click', (e) => {
         e.stopPropagation();
-        navLinks.classList.toggle("hidden");
-        navLinks.classList.toggle("flex");
+        navLinks.classList.toggle('hidden');
+        navLinks.classList.toggle('flex');
       });
-
-      // Prevent menu from closing if clicked inside
-      navLinks.addEventListener("click", (e) => {
-        e.stopPropagation();
-      });
-
-      // Hide menu when clicking outside
-      document.body.addEventListener("click", () => {
-        if (navLinks.classList.contains("flex")) {
-          navLinks.classList.remove("flex");
-          navLinks.classList.add("hidden");
+      navLinks.addEventListener('click', (e) => e.stopPropagation());
+      document.body.addEventListener('click', () => {
+        if (navLinks.classList.contains('flex')) {
+          navLinks.classList.remove('flex');
+          navLinks.classList.add('hidden');
         }
       });
     </script>

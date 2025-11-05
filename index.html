@@ -9,21 +9,51 @@
   <script src="https://cdn.tailwindcss.com"></script>
 
   <style>
-    /* Blinking cursor for typing animation */
-    #typing-text::after {
-      content: '|';
-      animation: blink 1s infinite;
+    /* Readability palette (matte) */
+    .v-read h1, .v-read h2, .v-read h3, .v-read h4 { color: #FFFFFF; }
+    .v-read p, .v-read li, .v-read .desc { color: #E2E8F0; }
+    .btn { transition: all .2s ease-in-out; }
+
+    /* Generic horizontal scroller (no blur) */
+    .scroll-x {
+      display: flex;
+      gap: 16px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      -webkit-overflow-scrolling: touch;
+      scroll-behavior: smooth;
+      padding-bottom: 4px;
+      overscroll-behavior-x: contain;
     }
-    @keyframes blink {
-      0%, 50%, 100% { opacity: 1; }
-      25%, 75% { opacity: 0; }
+    .scroll-item { scroll-snap-align: start; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { scrollbar-width: none; }
+
+    /* SKILLS: 2-row horizontal grid scroller (no blur) on mobile */
+    .scroll-grid-2 {
+      display: grid;
+      grid-auto-flow: column;        /* scroll sideways */
+      grid-auto-columns: 250px;      /* bigger cards */
+      grid-template-rows: repeat(2, minmax(0, 1fr)); /* two rows */
+      gap: 18px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      -webkit-overflow-scrolling: touch;
+      scroll-behavior: smooth;
+      overscroll-behavior-x: contain;
+      padding-bottom: 6px;
     }
+    .scroll-grid-2 > * { scroll-snap-align: start; }
+
+    /* Typing cursor */
+    #typing-text::after { content: '|'; animation: blink 1s infinite; }
+    @keyframes blink { 0%,50%,100%{opacity:1} 25%,75%{opacity:0} }
   </style>
 </head>
 <body class="bg-slate-900 text-white">
 
- <!-- Header -->
-    <header class="flex justify-between items-center bg-black w-full h-16 px-4 sticky top-0 z-50">
+  <!-- Header (unchanged) -->
+  <header class="flex justify-between items-center bg-black w-full h-16 px-4 sticky top-0 z-50">
     <!-- Logo / Name -->
     <div class="text-2xl font-bold text-blue-500">
       <h1>
@@ -53,213 +83,355 @@
     </div>
   </header>
 
-  <!-- Main Content -->
-  <main class="pt-6 pb-12 flex flex-col items-center gap-6">
+  <!-- Main -->
+  <main class="pt-6 pb-14 flex flex-col items-center gap-12 v-read">
 
-    <!-- Hero / Profile Section -->
-    <div class="flex flex-col md:flex-row bg-slate-600 text-white p-6 gap-6 rounded-lg shadow-lg max-w-6xl w-full items-center">
+    <!-- Hero -->
+    <section class="flex flex-col md:flex-row bg-slate-800 text-white p-6 gap-6 rounded-xl shadow-lg max-w-6xl w-full items-center border border-slate-700">
+      <div class="flex-1 bg-slate-900 p-6 rounded-lg border border-slate-700">
+        <h1 class="text-3xl md:text-4xl font-extrabold leading-tight">Vishnu Dayal Kashaudhan</h1>
+        <p class="mt-2 text-lg desc">
+          Hi Everyone, I am <span id="typing-text" class="font-semibold"></span>
+        </p>
 
-      <!-- Text Section -->
-      <div class="flex-1 bg-slate-500 p-6 rounded-lg">
-        <div class="text-blue-400 mb-4">
-          <h1 class="text-3xl font-bold">Vishnu Dayal Kashaudhan</h1>
-          <p class="mt-2 text-white text-lg">
-            Hi Everyone, I am <span id="typing-text" class="font-semibold"></span>
-          </p>
-        </div>
-        <div class="flex gap-4 mt-4 flex-wrap">
-          <a href="projects.html" target="_parent"><button class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded-full border-0 outline-none focus:ring-0">
-            Projects
-          </button></a>
-          
-          <button class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded-full border-0 outline-none focus:ring-0">
-            CV Download
-          </button>
+        <div class="flex gap-4 mt-5 flex-wrap">
+          <a href="projects.html" class="btn bg-blue-600 hover:bg-blue-500 text-white font-bold py-2.5 px-6 rounded-lg focus:ring-2 focus:ring-blue-400">View Projects</a>
+          <a href="assets/resume/VISHNU DAYAL KASHAUDHAN RESUME.pdf" download="Vishnu Dayal-Resume" class="btn border border-blue-500 text-blue-400 hover:bg-blue-500 hover:text-white font-bold py-2.5 px-6 rounded-lg focus:ring-2 focus:ring-blue-400">Download Resume</a>
         </div>
       </div>
 
-      <!-- Image Section -->
       <div class="flex justify-center md:justify-end items-center">
-        <img class="w-40 h-40 md:w-64 md:h-64 rounded-full object-cover" src="vishnu.jpg" alt="Vishnu Image" draggable="false" dropzone="false">
+        <img class="w-40 h-40 md:w-64 md:h-64 rounded-full object-cover border-2 border-blue-500" src="./assets/profile.jpg" alt="Vishnu Image" draggable="false">
       </div>
+    </section>
 
-    </div>
-
-    <!-- Start of Skill (horizontal scroll) -->
-    <div class="max-w-6xl w-full">
-      <div class="flex items-center justify-between mb-2 px-2">
-        <h1 class="text-3xl font-bold">Skills</h1>
-        <a href="skills.html" class="text-sm bg-blue-500 hover:bg-blue-700 text-white px-3 py-2 rounded-full">See All</a>
-      </div>
-
-      <div class="py-4 px-2">
-        <div class="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          <!-- Card (repeatable) -->
-          <a href="skills.html" class="block" draggable="false">
-            <div class="bg-slate-800 text-white p-6 rounded-xl shadow-lg flex items-center space-x-4 transform transition duration-300 ease-out hover:-translate-y-2 hover:scale-105">
-              <img class="w-12 h-12 md:w-16 md:h-16 select-none" src="assets/logos/html.png" alt="HTML Logo" draggable="false" />
-              <div class="flex flex-col">
-                <h2 class="text-xl md:text-2xl font-bold">HTML</h2>
-              </div>
-            </div>
-          </a>
-
-          <a href="skills.html" class="block" draggable="false">
-            <div class="bg-slate-800 text-white p-6 rounded-xl shadow-lg flex items-center space-x-4 transform transition duration-300 ease-out hover:-translate-y-2 hover:scale-105">
-              <img class="w-12 h-12 md:w-16 md:h-16 select-none" src="./assets/logos/css.png" alt="CSS Logo" draggable="false" />
-              <div class="flex flex-col">
-                <h2 class="text-xl md:text-2xl font-bold">CSS</h2>
-              </div>
-            </div>
-          </a>
-
-          <a href="skills.html" class="block" draggable="false">
-            <div class="bg-slate-800 text-white p-6 rounded-xl shadow-lg flex items-center space-x-4 transform transition duration-300 ease-out hover:-translate-y-2 hover:scale-105">
-              <img class="w-12 h-12 md:w-16 md:h-16 select-none" src="./assets/logos/JavaScript.png" alt="JavaScript Logo" draggable="false" />
-              <div class="flex flex-col">
-                <h2 class="text-xl md:text-2xl font-bold">JavaScript</h2>
-              </div>
-            </div>
-          </a>
-
-          <a href="skills.html" class="block" draggable="false">
-            <div class="bg-slate-800 text-white p-6 rounded-xl shadow-lg flex items-center space-x-4 transform transition duration-300 ease-out hover:-translate-y-2 hover:scale-105">
-              <img class="w-12 h-12 md:w-16 md:h-16 select-none" src="./assets/logos/java.png" alt="Java Logo" draggable="false" />
-              <div class="flex flex-col">
-                <h2 class="text-xl md:text-2xl font-bold">JAVA</h2>
-              </div>
-            </div>
-          </a>
-
-          <a href="skills.html" class="block" draggable="false">
-            <div class="bg-slate-800 text-white p-6 rounded-xl shadow-lg flex items-center space-x-4 transform transition duration-300 ease-out hover:-translate-y-2 hover:scale-105">
-              <img class="w-12 h-12 md:w-16 md:h-16 select-none" src="./assets/logos/Python.png" alt="Python Logo" draggable="false" />
-              <div class="flex flex-col">
-                <h2 class="text-xl md:text-2xl font-bold">PYTHON</h2>
-              </div>
-            </div>
-          </a>
-
-          <a href="skills.html" class="block" draggable="false">
-            <div class="bg-slate-800 text-white p-6 rounded-xl shadow-lg flex items-center space-x-4 transform transition duration-300 ease-out hover:-translate-y-2 hover:scale-105">
-              <img class="w-12 h-12 md:w-16 md:h-16 select-none" src="./assets/logos/Tailwind.png" alt="Tailwind Logo" draggable="false" />
-              <div class="flex flex-col">
-                <h2 class="text-xl md:text-2xl font-bold">Tailwind CSS</h2>
-              </div>
-            </div>
-          </a>
-
-          <!-- Add more skill cards as needed -->
+    <!-- Highlights / Stats (fills space nicely) -->
+    <section class="max-w-6xl w-full px-4 -mt-2">
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+        <div class="bg-slate-800 border border-slate-700 rounded-xl p-5 text-center">
+          <h3 class="text-white text-2xl font-extrabold">6+</h3>
+          <p class="text-[#E2E8F0] text-sm mt-1">Projects Completed</p>
+        </div>
+        <div class="bg-slate-800 border border-slate-700 rounded-xl p-5 text-center">
+          <h3 class="text-white text-2xl font-extrabold">8</h3>
+          <p class="text-[#E2E8F0] text-sm mt-1">Core Skills</p>
+        </div>
+        <div class="bg-slate-800 border border-slate-700 rounded-xl p-5 text-center">
+          <h3 class="text-white text-2xl font-extrabold">CodeAlpha</h3>
+          <p class="text-[#E2E8F0] text-sm mt-1">Internship Completed</p>
         </div>
       </div>
-    </div>
-    <!-- End of Skill -->
+    </section>
 
-    <!-- Start of Project (horizontal scroll) -->
-    <div class="max-w-6xl w-full">
-      <div class="flex items-center justify-between mb-2 px-2">
-        <h1 class="text-3xl font-bold">Projects</h1>
-        <a href="projects.html" class="text-sm bg-blue-500 hover:bg-blue-700 text-white px-3 py-2 rounded-full">See All</a>
+    <!-- Skills (2-row scroller on mobile, grid on desktop) -->
+    <section class="max-w-6xl w-full px-4">
+      <div class="flex items-center justify-between mb-3">
+        <h2 class="text-2xl md:text-3xl font-bold">Skills</h2>
+        <a href="skills.html" class="text-sm bg-blue-600 hover:bg-blue-500 text-white px-3 py-2 rounded-full">See All</a>
       </div>
 
-      <div class="overflow-x-auto py-4 px-2">
-        <div class="flex gap-6 w-max">
-          <a href="projects.html" class="flex-shrink-0 min-w-[260px]" draggable="false">
-            <div class="bg-slate-800 text-white p-6 rounded-xl shadow-lg flex items-center space-x-4 transform transition duration-300 ease-out hover:-translate-y-2 hover:scale-105">
-              <img class="w-12 h-12 md:w-16 md:h-16 select-none" src="assets/logos/Waverockerz logo.png" alt="WaveRockerz Logo" draggable="false" />
+      <!-- mobile: 2-row sideways; md+: grid -->
+      <div class="md:hidden">
+        <div class="scroll-grid-2 no-scrollbar px-1">
+          <!-- item -->
+          <a href="skills.html" class="block">
+            <div class="bg-slate-800 border border-slate-700 rounded-2xl p-5 flex items-center gap-4 min-w-[250px]">
+              <img class="w-16 h-16" src="assets/logos/html.png" alt="HTML">
               <div>
-                <h2 class="text-xl md:text-2xl font-bold">WaveRockerz</h2>
+                <h3 class="text-white text-2xl font-bold">HTML</h3>
+                <p class="text-[#E2E8F0] text-xs">Semantic layouts</p>
               </div>
             </div>
           </a>
-
-          <!-- Example additional project card -->
-          <a href="projects.html" class="flex-shrink-0 min-w-[260px]" draggable="false">
-            <div class="bg-slate-800 text-white p-6 rounded-xl shadow-lg flex items-center space-x-4 transform transition duration-300 ease-out hover:-translate-y-2 hover:scale-105">
-              <img class="w-12 h-12 md:w-16 md:h-16 select-none" src="assets/logos/Waverockerz logo.png" alt="Project Logo" draggable="false" />
+          <a href="skills.html" class="block">
+            <div class="bg-slate-800 border border-slate-700 rounded-2xl p-5 flex items-center gap-4 min-w-[250px]">
+              <img class="w-16 h-16" src="assets/logos/css.png" alt="CSS">
               <div>
-                <h2 class="text-xl md:text-2xl font-bold">Project Two</h2>
+                <h3 class="text-white text-2xl font-bold">CSS</h3>
+                <p class="text-[#E2E8F0] text-xs">Flex/Grid, Animations</p>
               </div>
             </div>
           </a>
-
-          <!-- Add more project cards as needed -->
+          <a href="skills.html" class="block">
+            <div class="bg-slate-800 border border-slate-700 rounded-2xl p-5 flex items-center gap-4 min-w-[250px]">
+              <img class="w-16 h-16" src="assets/logos/JavaScript.png" alt="JavaScript">
+              <div>
+                <h3 class="text-white text-2xl font-bold">JavaScript</h3>
+                <p class="text-[#E2E8F0] text-xs">ES6, DOM, Fetch</p>
+              </div>
+            </div>
+          </a>
+          <a href="skills.html" class="block">
+            <div class="bg-slate-800 border border-slate-700 rounded-2xl p-5 flex items-center gap-4 min-w-[250px]">
+              <img class="w-16 h-16" src="assets/logos/Tailwind.png" alt="Tailwind CSS">
+              <div>
+                <h3 class="text-white text-2xl font-bold">Tailwind</h3>
+                <p class="text-[#E2E8F0] text-xs">Utility-first UI</p>
+              </div>
+            </div>
+          </a>
+          <a href="skills.html" class="block">
+            <div class="bg-slate-800 border border-slate-700 rounded-2xl p-5 flex items-center gap-4 min-w-[250px]">
+              <img class="w-16 h-16" src="assets/logos/java.png" alt="Java">
+              <div>
+                <h3 class="text-white text-2xl font-bold">Java</h3>
+                <p class="text-[#E2E8F0] text-xs">OOP basics</p>
+              </div>
+            </div>
+          </a>
+          <a href="skills.html" class="block">
+            <div class="bg-slate-800 border border-slate-700 rounded-2xl p-5 flex items-center gap-4 min-w-[250px]">
+              <img class="w-16 h-16" src="assets/logos/Python.png" alt="Python">
+              <div>
+                <h3 class="text-white text-2xl font-bold">Python</h3>
+                <p class="text-[#E2E8F0] text-xs">Scripting, basics</p>
+              </div>
+            </div>
+          </a>
+        </div>
+        <div class="flex justify-end gap-2 mt-2 pr-1">
+          <button id="skillsPrev" class="hidden sm:flex h-9 w-9 items-center justify-center rounded-full bg-slate-800 border border-slate-700 hover:bg-slate-700" aria-label="Scroll skills left">‹</button>
+          <button id="skillsNext" class="hidden sm:flex h-9 w-9 items-center justify-center rounded-full bg-slate-800 border border-slate-700 hover:bg-slate-700" aria-label="Scroll skills right">›</button>
         </div>
       </div>
-    </div>
-    <!-- End of Project -->
-<!--End of Project-->
 
+      <!-- tablet/desktop grid -->
+      <div class="hidden md:grid grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
+        <div class="bg-slate-800 border border-slate-700 rounded-2xl p-6 flex items-center gap-4">
+          <img class="w-16 h-16" src="assets/logos/html.png" alt="HTML">
+          <div>
+            <h3 class="text-white text-xl font-bold">HTML</h3>
+            <p class="text-[#E2E8F0] text-sm">Semantic layouts</p>
+          </div>
+        </div>
+        <div class="bg-slate-800 border border-slate-700 rounded-2xl p-6 flex items-center gap-4">
+          <img class="w-16 h-16" src="assets/logos/css.png" alt="CSS">
+          <div>
+            <h3 class="text-white text-xl font-bold">CSS</h3>
+            <p class="text-[#E2E8F0] text-sm">Flex/Grid, Animations</p>
+          </div>
+        </div>
+        <div class="bg-slate-800 border border-slate-700 rounded-2xl p-6 flex items-center gap-4">
+          <img class="w-16 h-16" src="assets/logos/JavaScript.png" alt="JavaScript">
+          <div>
+            <h3 class="text-white text-xl font-bold">JavaScript</h3>
+            <p class="text-[#E2E8F0] text-sm">ES6, DOM, Fetch</p>
+          </div>
+        </div>
+        <div class="bg-slate-800 border border-slate-700 rounded-2xl p-6 flex items-center gap-4">
+          <img class="w-16 h-16" src="assets/logos/Tailwind.png" alt="Tailwind CSS">
+          <div>
+            <h3 class="text-white text-xl font-bold">Tailwind CSS</h3>
+            <p class="text-[#E2E8F0] text-sm">Utility-first UI</p>
+          </div>
+        </div>
+        <div class="bg-slate-800 border border-slate-700 rounded-2xl p-6 flex items-center gap-4">
+          <img class="w-16 h-16" src="assets/logos/java.png" alt="Java">
+          <div>
+            <h3 class="text-white text-xl font-bold">Java</h3>
+            <p class="text-[#E2E8F0] text-sm">OOP basics</p>
+          </div>
+        </div>
+        <div class="bg-slate-800 border border-slate-700 rounded-2xl p-6 flex items-center gap-4">
+          <img class="w-16 h-16" src="assets/logos/Python.png" alt="Python">
+          <div>
+            <h3 class="text-white text-xl font-bold">Python</h3>
+            <p class="text-[#E2E8F0] text-sm">Scripting, basics</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
+    <!-- Projects (horizontal scroller + featured row) -->
+    <section class="max-w-6xl w-full px-4">
+      <div class="flex items-center justify-between mb-2">
+        <h2 class="text-2xl md:text-3xl font-bold">Projects</h2>
+        <a href="projects.html" class="text-sm bg-blue-600 hover:bg-blue-500 text-white px-3 py-2 rounded-full">See All</a>
+      </div>
 
+      <div id="projStrip" class="scroll-x no-scrollbar px-1">
+        <!-- WaveRockerz -->
+        <a href="projects.html" class="scroll-item flex-shrink-0 min-w-[320px] max-w-[360px]">
+          <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700 flex items-center gap-4">
+            <img class="w-16 h-16 rounded bg-slate-900 p-2" src="assets/logos/Waverockerz logo.png" alt="WaveRockerz" />
+            <div class="min-w-0">
+              <h3 class="text-xl font-bold truncate">WaveRockerz</h3>
+              <p class="desc text-sm truncate">Spotify-like UI clone</p>
+            </div>
+          </div>
+        </a>
 
-</div>
+        <!-- To-Do Website -->
+        <a href="projects.html" class="scroll-item flex-shrink-0 min-w-[320px] max-w-[360px]">
+          <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700 flex items-center gap-4">
+            <img class="w-16 h-16 rounded bg-slate-900 p-2" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRueyFd0JlPh8_z-gFk4ga8PI-DueWsZIDwaE0_iu1oOm8NI3W9eoQ_rBLWJNY-SE_LxlQ&usqp=CAU" alt="To-Do" />
+            <div class="min-w-0">
+              <h3 class="text-xl font-bold truncate">To-Do Website</h3>
+              <p class="desc text-sm truncate">Task manager (HTML/CSS/JS)</p>
+            </div>
+          </div>
+        </a>
+
+        <!-- Calculator -->
+        <a href="projects.html" class="scroll-item flex-shrink-0 min-w-[320px] max-w-[360px]">
+          <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700 flex items-center gap-4">
+            <img class="w-16 h-16 rounded bg-slate-900 p-2" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlSKUph_kOUmQ-NrH0QgeD4mqZB85shJUMNQ&s" alt="Calculator" />
+            <div class="min-w-0">
+              <h3 class="text-xl font-bold truncate">Calculator</h3>
+              <p class="desc text-sm truncate">Dual theme calc (JS)</p>
+            </div>
+          </div>
+        </a>
+
+        <!-- Image Gallery -->
+        <a href="projects.html" class="scroll-item flex-shrink-0 min-w-[320px] max-w-[360px]">
+          <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700 flex items-center gap-4">
+            <img class="w-16 h-16 rounded bg-slate-900 p-2" src="https://static.vecteezy.com/system/resources/thumbnails/022/187/219/small/landscape-photo-3d-icon-illustration-png.png" alt="Image Gallery" />
+            <div class="min-w-0">
+              <h3 class="text-xl font-bold truncate">Image Gallery</h3>
+              <p class="desc text-sm truncate">Responsive gallery (JS)</p>
+            </div>
+          </div>
+        </a>
+
+        <!-- Space Shooter -->
+        <a href="projects.html" class="scroll-item flex-shrink-0 min-w-[320px] max-w-[360px]">
+          <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700 flex items-center gap-4">
+            <img class="w-16 h-16 rounded bg-slate-900 p-2" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGG6-BEtUHDhMAqVgXexelAPpexaKxoxS9zNHXLh49UfmMBa07H7rQL9jGGyofZoFhRuI&usqp=CAU" alt="Space Shooter" />
+            <div class="min-w-0">
+              <h3 class="text-xl font-bold truncate">Space Shooter</h3>
+              <p class="desc text-sm truncate">Simple web shooter</p>
+            </div>
+          </div>
+        </a>
+
+        <!-- Healthcare AI -->
+        <a href="projects.html" class="scroll-item flex-shrink-0 min-w-[320px] max-w-[360px]">
+          <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700 flex items-center gap-4">
+            <img class="w-16 h-16 rounded bg-slate-900 p-2" src="./assets/logos/HEALTHCARE.jpg" alt="Healthcare AI" />
+            <div class="min-w-0">
+              <h3 class="text-xl font-bold truncate">Healthcare AI</h3>
+              <p class="desc text-sm truncate">Chatbot/assistant (web)</p>
+            </div>
+          </div>
+        </a>
+      </div>
+
+      <!-- Featured row under scroller -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5 mt-6">
+        <a href="projects.html" class="block">
+          <div class="bg-slate-800 border border-slate-700 rounded-2xl p-5 h-full">
+            <h3 class="text-white text-lg font-semibold">To-Do Website</h3>
+            <p class="text-[#E2E8F0] text-sm mt-1">Task manager with clean UI and local storage.</p>
+            <div class="mt-4 flex gap-2 text-xs">
+              <span class="px-2 py-1 rounded bg-slate-900 border border-slate-700">HTML</span>
+              <span class="px-2 py-1 rounded bg-slate-900 border border-slate-700">CSS</span>
+              <span class="px-2 py-1 rounded bg-slate-900 border border-slate-700">JS</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="projects.html" class="block">
+          <div class="bg-slate-800 border border-slate-700 rounded-2xl p-5 h-full">
+            <h3 class="text-white text-lg font-semibold">Calculator</h3>
+            <p class="text-[#E2E8F0] text-sm mt-1">Light/Dark dual theme, responsive.</p>
+            <div class="mt-4 flex gap-2 text-xs">
+              <span class="px-2 py-1 rounded bg-slate-900 border border-slate-700">HTML</span>
+              <span class="px-2 py-1 rounded bg-slate-900 border border-slate-700">CSS</span>
+              <span class="px-2 py-1 rounded bg-slate-900 border border-slate-700">JS</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="projects.html" class="block">
+          <div class="bg-slate-800 border border-slate-700 rounded-2xl p-5 h-full">
+            <h3 class="text-white text-lg font-semibold">Healthcare AI</h3>
+            <p class="text-[#E2E8F0] text-sm mt-1">Chatbot/assistant for healthcare FAQs.</p>
+            <div class="mt-4 flex gap-2 text-xs">
+              <span class="px-2 py-1 rounded bg-slate-900 border border-slate-700">HTML</span>
+              <span class="px-2 py-1 rounded bg-slate-900 border border-slate-700">CSS</span>
+              <span class="px-2 py-1 rounded bg-slate-900 border border-slate-700">JS</span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- Contact (on home) -->
+    <section class="max-w-6xl w-full px-4">
+      <div class="bg-slate-800 border border-slate-700 rounded-xl p-6 md:p-8">
+        <h2 class="text-2xl md:text-3xl font-bold">Contact</h2>
+        <p class="desc mt-2">Want to collaborate or offer an internship? Reach out:</p>
+
+        <div class="mt-4 flex flex-wrap gap-3">
+          <a href="mailto:vishnudayalkashaudhan@gmail.com" class="border border-blue-500 text-blue-400 hover:bg-blue-500 hover:text-white px-4 py-2 rounded-lg">Email</a>
+          <a href="https://linkedin.com/comm/mynetwork/discovery-see-all?usecase=PEOPLE_FOLLOWS&followMember=vishnu-dayal" target="_blank" class="border border-blue-500 text-blue-400 hover:bg-blue-500 hover:text-white px-4 py-2 rounded-lg">LinkedIn</a>
+          <a href="https://github.com/Vishnu07122007" target="_blank" class="border border-blue-500 text-blue-400 hover:bg-blue-500 hover:text-white px-4 py-2 rounded-lg">GitHub</a>
+          <a href="contacts.html" class="bg-blue-600 hover:bg-blue-500 text-white px-4 py-2 rounded-lg">Go to Contact Page</a>
+        </div>
+      </div>
+    </section>
+
   </main>
-<!-- Footer -->
-<footer class="bg-black text-white text-center w-full h-16 flex items-center justify-center mt-8 border-t-4 border-blue-500">
-  <div class="max-w-6xl mx-auto px-4">
-    &copy; 2025 All Rights Reserved | Vishnu Dayal Kashaudhan
-  </div>
-</footer>
 
+  <!-- Footer (unchanged) -->
+  <footer class="bg-black text-white text-center w-full h-16 flex items-center justify-center mt-8 border-t-4 border-blue-500">
+    <div class="max-w-6xl mx-auto px-4">
+      &copy; 2025 All Rights Reserved | Vishnu Dayal Kashaudhan
+    </div>
+  </footer>
 
-
-  <!-- JavaScript for Mobile Menu -->
+  <!-- Mobile Menu -->
   <script>
     const menuBtn = document.getElementById("menu-btn");
     const navLinks = document.getElementById("nav-links");
-
-    // Toggle menu on button click
-    menuBtn.addEventListener("click", (e) => {
-      e.stopPropagation();
-      navLinks.classList.toggle("hidden");
-      navLinks.classList.toggle("flex");
-    });
-
-    // Prevent menu from closing if clicked inside
-    navLinks.addEventListener("click", (e) => {
-      e.stopPropagation();
-    });
-
-    // Hide menu when clicking outside
+    menuBtn.addEventListener("click", (e) => { e.stopPropagation(); navLinks.classList.toggle("hidden"); navLinks.classList.toggle("flex"); });
+    navLinks.addEventListener("click", (e) => { e.stopPropagation(); });
     document.body.addEventListener("click", () => {
-      if (navLinks.classList.contains("flex")) {
-        navLinks.classList.remove("flex");
-        navLinks.classList.add("hidden");
-      }
+      if (navLinks.classList.contains("flex")) { navLinks.classList.remove("flex"); navLinks.classList.add("hidden"); }
     });
   </script>
 
-  <!-- Typing Animation Script -->
+  <!-- Typing Animation -->
   <script>
-    const roles = ["Web Developer", "Data Analyst", "Problem Solver" , "Frontend Developer"];
-    let index = 0;
-    let charIndex = 0;
+    const roles = ["Web Developer", "Data Analyst", "Problem Solver", "Frontend Developer"];
+    let index = 0, charIndex = 0;
     const typingText = document.getElementById("typing-text");
 
     function typeRole() {
+      if (!typingText) return;
       if (charIndex < roles[index].length) {
         typingText.textContent += roles[index].charAt(charIndex);
         charIndex++;
-        setTimeout(typeRole,50);
+        setTimeout(typeRole, 50);
       } else {
-        setTimeout(eraseRole, 2000);
+        setTimeout(eraseRole, 1200);
       }
     }
-
     function eraseRole() {
       if (charIndex > 0) {
         typingText.textContent = roles[index].substring(0, charIndex - 1);
         charIndex--;
-        setTimeout(eraseRole, 100);
+        setTimeout(eraseRole, 35);
       } else {
         index = (index + 1) % roles.length;
-        setTimeout(typeRole, 500);
+        setTimeout(typeRole, 350);
       }
     }
-
     typeRole();
   </script>
 
+  <!-- Scroller Arrow Controls (for mobile two-row skills) -->
+  <script>
+    function bindArrows(containerId, prevId, nextId, stepPx = 600) {
+      const el = document.getElementById(containerId);
+      const prev = document.getElementById(prevId);
+      const next = document.getElementById(nextId);
+      if (!el || !prev || !next) return;
+      prev.addEventListener('click', () => el.scrollBy({ left: -stepPx, behavior: 'smooth' }));
+      next.addEventListener('click', () => el.scrollBy({ left:  stepPx, behavior: 'smooth' }));
+    }
+    bindArrows('skillsGrid', 'skillsPrev', 'skillsNext', 600); // matches .scroll-grid-2 width
+  </script>
 </body>
 </html>

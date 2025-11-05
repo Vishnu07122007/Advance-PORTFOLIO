@@ -3,18 +3,25 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Vishnu PORTFOLIO</title>
+    <title>Vishnu PORTFOLIO · Skills</title>
 
-    <link
-      href="https://unpkg.com/tailwindcss@1.9.6/dist/tailwind.min.css"
-      rel="stylesheet"
-    />
+    <!-- Tailwind CSS -->
     <link href="./output.css" rel="stylesheet" />
-  </head>
-  <body class="bg-slate-900">
 
-    <!-- Header -->
-    <header class="flex justify-between items-center bg-black w-full h-16 px-4 sticky top-0 z-50">
+    <style>
+      .skill-card {
+        transition: all 0.25s ease-in-out;
+      }
+      .skill-card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 8px 18px rgba(0, 0, 0, 0.4);
+      }
+    </style>
+  </head>
+
+  <body class="bg-slate-900 text-white">
+       <!-- Header (unchanged) -->
+  <header class="flex justify-between items-center bg-black w-full h-16 px-4 sticky top-0 z-50">
     <!-- Logo / Name -->
     <div class="text-2xl font-bold text-blue-500">
       <h1>
@@ -46,152 +53,124 @@
 
     <!-- Main Content -->
     <main>
-      <div class="bg-slate-900 p-5 select-none">
-        <h1 class="text-white font-bold md:text-4xl text-2xl flex justify-center p-1 m-6 pb-5">Skills/ Known Technology</h1>
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 place-items-stretch">
+      <section class="bg-slate-900 select-none">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+          <h1 class="text-white font-bold md:text-4xl text-2xl text-center m-6 pb-5">
+            Skills & Technologies
+          </h1>
 
-          <!-- Card 1: HTML 5 -->
-          <div
-            class="bg-slate-800 text-white p-8 rounded-xl shadow-lg flex flex-col items-center space-y-4 
-                   transform transition duration-300 ease-out hover:-translate-y-3 hover:scale-105 hover:shadow-2xl"
-          >
-            <img class="w-24 h-24 select-none" src="./assets/logos/html.png" alt="Html icon" draggable="false" />
-            <h2 class="text-2xl font-bold">HTML 5</h2>
-            <p class="text-center text-gray-300">
-              HTML5 is the backbone of the web. It defines the structure of web pages using elements like headings, paragraphs, images, and links.
-            </p>
+          <!-- Skills Grid -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 place-items-stretch">
+            
+            <!-- HTML -->
+            <div class="skill-card bg-slate-800 text-white p-6 rounded-xl border border-white shadow-lg flex flex-col justify-between">
+              <img class="w-20 h-20 object-contain rounded-full bg-slate-900 p-2 mx-auto" src="./assets/logos/html.png" alt="HTML" />
+              <h2 class="text-2xl font-semibold text-center text-white mt-4">HTML5</h2>
+              <p class="text-center text-[#E2E8F0] text-sm mt-2 leading-relaxed">
+                Defines the structure of web pages using semantic elements like headings, sections, and multimedia.
+              </p>
+            </div>
+
+            <!-- CSS -->
+            <div class="skill-card bg-slate-800 text-white p-6 rounded-xl border border-white shadow-lg flex flex-col justify-between">
+              <img class="w-20 h-20 object-contain rounded-full bg-slate-900 p-2 mx-auto" src="./assets/logos/css.png" alt="CSS" />
+              <h2 class="text-2xl font-semibold text-center text-white mt-4">CSS3</h2>
+              <p class="text-center text-[#E2E8F0] text-sm mt-2 leading-relaxed">
+                Styles and enhances websites with layouts, animations, and modern responsive designs.
+              </p>
+            </div>
+
+            <!-- JavaScript -->
+            <div class="skill-card bg-slate-800 text-white p-6 rounded-xl border border-white shadow-lg flex flex-col justify-between">
+              <img class="w-20 h-20 object-contain rounded-full bg-slate-900 p-2 mx-auto" src="./assets/logos/JavaScript.png" alt="JavaScript" />
+              <h2 class="text-2xl font-semibold text-center text-white mt-4">JavaScript</h2>
+              <p class="text-center text-[#E2E8F0] text-sm mt-2 leading-relaxed">
+                Brings websites to life by enabling interactivity, logic, and DOM manipulation.
+              </p>
+            </div>
+
+            <!-- Java -->
+            <div class="skill-card bg-slate-800 text-white p-6 rounded-xl border border-white shadow-lg flex flex-col justify-between">
+              <img class="w-20 h-20 object-contain rounded-full bg-slate-900 p-2 mx-auto" src="./assets/logos/java.png" alt="Java" />
+              <h2 class="text-2xl font-semibold text-center text-white mt-4">Java</h2>
+              <p class="text-center text-[#E2E8F0] text-sm mt-2 leading-relaxed">
+                Object-oriented language used for backend systems, Android apps, and enterprise development.
+              </p>
+            </div>
+
+            <!-- Python -->
+            <div class="skill-card bg-slate-800 text-white p-6 rounded-xl border border-white shadow-lg flex flex-col justify-between">
+              <img class="w-20 h-20 object-contain rounded-full bg-slate-900 p-2 mx-auto" src="./assets/logos/Python.png" alt="Python" />
+              <h2 class="text-2xl font-semibold text-center text-white mt-4">Python</h2>
+              <p class="text-center text-[#E2E8F0] text-sm mt-2 leading-relaxed">
+                Multi-purpose language popular for AI, data science, and automation.
+              </p>
+            </div>
+
+            <!-- Tailwind CSS -->
+            <div class="skill-card bg-slate-800 text-white p-6 rounded-xl border border-white shadow-lg flex flex-col justify-between">
+              <img class="w-20 h-20 object-contain rounded-full bg-slate-900 p-2 mx-auto" src="./assets/logos/Tailwind.png" alt="Tailwind" />
+              <h2 class="text-2xl font-semibold text-center text-white mt-4">Tailwind CSS</h2>
+              <p class="text-center text-[#E2E8F0] text-sm mt-2 leading-relaxed">
+                Utility-first framework to build responsive designs efficiently.
+              </p>
+            </div>
+
+            <!-- Bootstrap -->
+            <div class="skill-card bg-slate-800 text-white p-6 rounded-xl border border-white shadow-lg flex flex-col justify-between">
+              <img class="w-20 h-20 object-contain rounded-full bg-slate-900 p-2 mx-auto" src="./assets/logos/bootstrap.png" alt="Bootstrap" />
+              <h2 class="text-2xl font-semibold text-center text-white mt-4">Bootstrap 5</h2>
+              <p class="text-center text-[#E2E8F0] text-sm mt-2 leading-relaxed">
+                Prebuilt responsive grid and components for quick development.
+              </p>
+            </div>
+
+            <!-- React -->
+            <div class="skill-card bg-slate-800 text-white p-6 rounded-xl border border-white shadow-lg flex flex-col justify-between">
+              <img class="w-20 h-20 object-contain rounded-full bg-slate-900 p-2 mx-auto" src="./assets/logos/react.png" alt="React" />
+              <h2 class="text-2xl font-semibold text-center text-white mt-4">React</h2>
+              <p class="text-center text-[#E2E8F0] text-sm mt-2 leading-relaxed">
+                JavaScript library for building reusable and fast front-end components.
+              </p>
+            </div>
+
+            <!-- C -->
+            <div class="skill-card bg-slate-800 text-white p-6 rounded-xl border border-white shadow-lg flex flex-col justify-between">
+              <img class="w-20 h-20 object-contain rounded-full bg-slate-900 p-2 mx-auto" src="./assets/logos/c.png" alt="C" />
+              <h2 class="text-2xl font-semibold text-center text-white mt-4">C Programming</h2>
+              <p class="text-center text-[#E2E8F0] text-sm mt-2 leading-relaxed">
+                Foundation of programming and system-level development, known for speed and precision.
+              </p>
+            </div>
           </div>
-
-          <!-- Card 2: CSS 3 -->
-          <div
-            class="bg-slate-800 text-white p-8 rounded-xl shadow-lg flex flex-col items-center space-y-4 
-                   transform transition duration-300 ease-out hover:-translate-y-3 hover:scale-105 hover:shadow-2xl"
-          >
-            <img class="w-24 h-24 select-none" src="./assets/logos/css.png" alt="CSS icon" draggable="false" />
-            <h2 class="text-2xl font-bold">CSS 3</h2>
-            <p class="text-center text-gray-300">
-              CSS3 is used to style web pages with colors, layouts, transitions, and animations, making websites visually appealing.
-            </p>
-          </div>
-
-          <!-- Card 3: JavaScript -->
-          <div
-            class="bg-slate-800 text-white p-8 rounded-xl shadow-lg flex flex-col items-center space-y-4 
-                   transform transition duration-300 ease-out hover:-translate-y-3 hover:scale-105 hover:shadow-2xl"
-          >
-            <img class="w-24 h-24 select-none" src="./assets/logos/JavaScript.png" alt="JavaScript icon" draggable="false" />
-            <h2 class="text-2xl font-bold">JavaScript</h2>
-            <p class="text-center text-gray-300">
-              JavaScript brings interactivity to the web by handling dynamic content, form validation, events, and animations.
-            </p>
-          </div>
-
-          <!-- Card 4: Java -->
-          <div
-            class="bg-slate-800 text-white p-8 rounded-xl shadow-lg flex flex-col items-center space-y-4 
-                   transform transition duration-300 ease-out hover:-translate-y-3 hover:scale-105 hover:shadow-2xl"
-          >
-            <img class="w-24 h-24 select-none" src="./assets/logos/java.png" alt="Java icon" draggable="false" />
-            <h2 class="text-2xl font-bold">Java</h2>
-            <p class="text-center text-gray-300">
-              Java is a powerful, object-oriented language widely used for enterprise applications, Android development, and backend systems.
-            </p>
-          </div>
-
-          <!-- Card 5: Python -->
-          <div
-            class="bg-slate-800 text-white p-8 rounded-xl shadow-lg flex flex-col items-center space-y-4 
-                   transform transition duration-300 ease-out hover:-translate-y-3 hover:scale-105 hover:shadow-2xl"
-          >
-            <img class="w-24 h-24 select-none" src="./assets/logos/python.png" alt="Python icon" draggable="false" />
-            <h2 class="text-2xl font-bold">Python</h2>
-            <p class="text-center text-gray-300">
-              Python is a versatile language known for simplicity. It is widely used in AI, data science, web apps, and automation.
-            </p>
-          </div>
-
-          <!-- Card 6: Tailwind CSS -->
-          <div
-            class="bg-slate-800 text-white p-8 rounded-xl shadow-lg flex flex-col items-center space-y-4 
-                   transform transition duration-300 ease-out hover:-translate-y-3 hover:scale-105 hover:shadow-2xl"
-          >
-            <img class="w-24 h-24 select-none" src="./assets/logos/tailwind.png" alt="Tailwind CSS icon" draggable="false" />
-            <h2 class="text-2xl font-bold">Tailwind CSS</h2>
-            <p class="text-center text-gray-300">
-              Tailwind CSS is a utility-first framework that speeds up styling with pre-built classes for responsive, modern design.
-            </p>
-          </div>
-
-          <!-- Card 7: Bootstrap 5 -->
-          <div
-            class="bg-slate-800 text-white p-8 rounded-xl shadow-lg flex flex-col items-center space-y-4 
-                   transform transition duration-300 ease-out hover:-translate-y-3 hover:scale-105 hover:shadow-2xl"
-          >
-            <img class="w-24 h-24 select-none" src="./assets/logos/bootstrap.png" alt="Bootstrap icon" draggable="false" />
-            <h2 class="text-2xl font-bold">Bootstrap 5</h2>
-            <p class="text-center text-gray-300">
-              Bootstrap 5 is a CSS framework providing responsive grids, components, and utilities to quickly build modern websites.
-            </p>
-          </div>
-
-          <!-- Card 8: React -->
-          <div
-            class="bg-slate-800 text-white p-8 rounded-xl shadow-lg flex flex-col items-center space-y-4 
-                   transform transition duration-300 ease-out hover:-translate-y-3 hover:scale-105 hover:shadow-3xl"
-          >
-            <img class="w-24 h-24 select-none" src="./assets/logos/react.png" alt="React icon" draggable="false" />
-            <h2 class="text-2xl font-bold">React</h2>
-            <p class="text-center text-gray-300">
-              React is a JavaScript library for building fast and reusable user interfaces using components and a virtual DOM.
-            </p>
-          </div>
-
-          <!-- Card 9: C -->
-          <div
-            class="bg-slate-800 text-white p-8 rounded-xl shadow-lg flex flex-col items-center space-y-4 
-                   transform transition duration-300 ease-out hover:-translate-y-3 hover:scale-105 hover:shadow-2xl"
-          >
-            <img class="w-24 h-24 select-none" src="./assets/logos/c.png" alt="C icon" draggable="false" />
-            <h2 class="text-2xl font-bold">C</h2>
-            <p class="text-center text-gray-300">
-              C is a low-level programming language known for speed and efficiency, often used in system software and operating systems.
-            </p>
-          </div>
-
         </div>
-      </div>
+      </section>
     </main>
-<!-- Footer -->
-<footer class="bg-black text-white text-center w-full h-16 flex items-center justify-center mt-8 border-t-4 border-blue-500">
-  <div class="max-w-6xl mx-auto px-4">
-    &copy; 2025 All Rights Reserved | Vishnu Dayal Kashaudhan
-  </div>
-</footer>
 
+    <!-- Footer -->
+    <footer class="bg-black text-white text-center w-full h-16 flex items-center justify-center mt-8 border-t-4 border-blue-500">
+      <div class="max-w-6xl mx-auto px-4">
+        &copy; 2025 All Rights Reserved | Vishnu Dayal Kashaudhan
+      </div>
+    </footer>
 
-
-    <!-- JavaScript for Mobile Menu -->
+    <!-- Mobile Menu Script -->
     <script>
       const menuBtn = document.getElementById("menu-btn");
       const navLinks = document.getElementById("nav-links");
-
-      // Toggle menu on button click
       menuBtn.addEventListener("click", (e) => {
         e.stopPropagation();
+        const open = navLinks.classList.contains("hidden");
         navLinks.classList.toggle("hidden");
         navLinks.classList.toggle("flex");
+        menuBtn.setAttribute("aria-expanded", String(open));
       });
-
-      // Prevent menu from closing if clicked inside
-      navLinks.addEventListener("click", (e) => {
-        e.stopPropagation();
-      });
-
-      // Hide menu when clicking outside
+      navLinks.addEventListener("click", (e) => e.stopPropagation());
       document.body.addEventListener("click", () => {
         if (navLinks.classList.contains("flex")) {
           navLinks.classList.remove("flex");
           navLinks.classList.add("hidden");
+          menuBtn.setAttribute("aria-expanded", "false");
         }
       });
     </script>

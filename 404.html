@@ -1,211 +1,168 @@
 <!doctype html>
 <html lang="en">
 <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>404 — Page not found</title>
-    <link rel="icon" type="image/x-icon" href="assets/logos/favicon.ico" />
-    <link rel="stylesheet" href="/path/to/your-main.css">
-    <style>
-        :root{
-            --bg-1:#071029;
-            --bg-2:#0b2540;
-            --card-bg: rgba(255,255,255,0.04);
-            --card-border: rgba(255,255,255,0.06);
-            --muted: rgba(255,255,255,0.75);
-            --accent: #06b6d4; /* teal */
-            --glass-blur: 8px;
-            --radius: 14px;
-            --max-width: 980px;
-        }
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>404 — Page not found</title>
+  <link rel="icon" type="image/x-icon" href="assets/logos/favicon.ico" />
 
-        html,body{height:100%;}
-        body{
-            margin:0;
-            font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
-            background: linear-gradient(135deg,var(--bg-1),var(--bg-2));
-            color: #fff;
-            -webkit-font-smoothing:antialiased;
-            -moz-osx-font-smoothing:grayscale;
-            display:flex;
-            align-items:center;
-            justify-content:center;
-            padding:36px;
-        }
+  <style>
+    :root{
+      /* Flat theme — no glass, no glow */
+      --bg: #0b1220;
+      --panel: #111827;           /* slate-900-ish */
+      --border: #1f2937;          /* slate-800-ish */
+      --text: #e5e7eb;            /* slate-200 */
+      --muted: #9ca3af;           /* slate-400 */
+      --accent: #06b6d4;          /* cyan-500 */
+      --radius: 14px;
+      --max-width: 980px;
+    }
 
-        .wrap{ width:100%; max-width:var(--max-width); }
+    html,body{height:100%;}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, Inter;
+      background: var(--bg);
+      color: var(--text);
+      display:flex; align-items:center; justify-content:center;
+      padding:32px;
+    }
 
-        .error-card{
-            display:flex;
-            gap:28px;
-            align-items:center;
-            background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
-            border: 1px solid var(--card-border);
-            padding:28px;
-            border-radius:var(--radius);
-            box-shadow: 0 10px 30px rgba(2,6,23,0.6);
-            backdrop-filter: blur(var(--glass-blur));
-        }
+    .wrap{ width:100%; max-width:var(--max-width); }
 
-        /* artwork column */
-        .visual{
-            width:260px;
-            min-width:180px;
-            display:flex;
-            align-items:center;
-            justify-content:center;
-            padding:12px;
-        }
-        .illustration{
-            width:160px;
-            height:160px;
-            border-radius:10px;
-            background: linear-gradient(135deg, rgba(6,182,212,0.12), rgba(255,255,255,0.02));
-            display:grid;
-            place-items:center;
-            color:var(--accent);
-            font-weight:700;
-            font-size:40px;
-            box-shadow: inset 0 1px 0 rgba(255,255,255,0.02), 0 6px 18px rgba(2,6,23,0.45);
-        }
+    .error-card{
+      display:flex; gap:24px; align-items:center;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      padding:24px; border-radius:var(--radius);
+      /* removed: gradients, heavy shadows, blur (glass) */
+      box-shadow: none;
+    }
 
-        .content{ flex:1; min-width:0; }
-        .error-code{
-            font-weight:800;
-            font-size:88px;
-            line-height:1;
-            margin:0;
-            background: linear-gradient(90deg,var(--accent), #60a5fa 70%);
-            -webkit-background-clip:text;
-            background-clip:text;
-            color:transparent;
-            letter-spacing:-2px;
-        }
+    .visual{
+      width:220px; min-width:160px;
+      display:flex; align-items:center; justify-content:center;
+    }
+    .illustration{
+      width:120px; height:120px; border-radius:10px;
+      background: #0f172a; /* flat block */
+      display:grid; place-items:center;
+      color: var(--accent); font-weight:800; font-size:34px;
+      border:1px solid var(--border);
+    }
 
-        h1{ margin:6px 0 8px; font-size:24px; color:var(--muted); }
-        p{ margin:0 0 16px; color:rgba(255,255,255,0.8) }
+    .content{ flex:1; min-width:0; }
+    .error-code{
+      font-weight:900; font-size:72px; line-height:1; margin:0;
+      color: var(--accent); letter-spacing:-1px;
+    }
 
-        .actions{ display:flex; gap:10px; flex-wrap:wrap; margin:16px 0; }
-        .btn{
-            font-weight:600;
-            padding:8px 14px;
-            border-radius:10px;
-            border:1px solid transparent;
-            background:transparent;
-            color:var(--muted);
-            cursor:pointer;
-            transition:transform .12s ease, box-shadow .12s ease, opacity .12s;
-        }
-        .btn:hover{ transform:translateY(-2px); }
-        .btn:active{ transform:translateY(0); }
+    h1{ margin:6px 0 8px; font-size:22px; color:var(--muted); }
+    p{ margin:0 0 14px; color:#cbd5e1; }
 
-        .btn.primary{
-            background: linear-gradient(90deg,var(--accent), #60a5fa);
-            color:#04202a;
-            box-shadow: 0 6px 18px rgba(6,182,212,0.12);
-            border-color: rgba(6,182,212,0.15);
-        }
+    .actions{ display:flex; gap:10px; flex-wrap:wrap; margin:16px 0; }
+    .btn{
+      font-weight:600; padding:9px 14px; border-radius:10px;
+      border:1px solid var(--border); background:#0f172a; color:#d1d5db;
+      cursor:pointer; transition: transform .12s ease, opacity .12s ease;
+    }
+    .btn:hover{ transform:translateY(-1px); }
+    .btn:active{ transform:translateY(0); }
 
-        .btn.ghost{
-            background:transparent;
-            border:1px solid rgba(255,255,255,0.08);
-            color:var(--muted);
-        }
+    .btn.primary{
+      background: var(--accent); color:#04202a; border-color: transparent;
+    }
 
-        .meta{ color:rgba(255,255,255,0.6); font-size:14px; margin-top:6px; }
+    .meta{ color:var(--muted); font-size:14px; margin-top:6px; }
 
-        /* responsive */
-        @media (max-width:880px){
-            .error-card{ flex-direction:column; padding:20px; align-items:flex-start; gap:12px; }
-            .visual{ width:100%; justify-content:flex-start; padding:0; }
-            .illustration{ width:120px; height:120px; font-size:28px; }
-            .error-code{ font-size:56px; }
-        }
-
-        /* respect reduced motion */
-        @media (prefers-reduced-motion: reduce){
-            .btn{ transition:none; }
-        }
-    </style>
+    @media (max-width:880px){
+      .error-card{ flex-direction:column; padding:20px; align-items:flex-start; gap:12px; }
+      .visual{ width:100%; justify-content:flex-start; }
+      .illustration{ width:96px; height:96px; font-size:26px; }
+      .error-code{ font-size:52px; }
+    }
+  </style>
 </head>
 <body>
-    <header class="site-header" aria-hidden="true"></header>
+  <main class="wrap" role="main" aria-labelledby="page-title">
+    <div class="error-card" aria-labelledby="page-title">
+      <div class="visual" aria-hidden="true">
+        <div class="illustration" aria-hidden="true">404</div>
+      </div>
 
-    <main class="wrap" role="main" aria-labelledby="page-title">
-        <div class="error-card card" aria-labelledby="page-title">
-            <div class="visual" aria-hidden="true">
-                <div class="illustration" aria-hidden="true">404</div>
-            </div>
+      <div class="content">
+        <div class="error-code" aria-hidden="true">404</div>
+        <h1 id="page-title">Page not found</h1>
+        <p>Either the link is broken or the page has moved. You’ll be redirected to the home page shortly.</p>
 
-            <div class="content">
-                <div class="error-code" aria-hidden="true">404</div>
-                <h1 id="page-title">Page not found</h1>
-                <p>Either the link is broken or the page has moved. You will be redirected to the home page shortly.</p>
-
-                <div class="actions">
-                    <a class="btn primary" href="/index.html"  title="Go to home">Home</a>
-                    <button class="btn" id="cancelBtn" type="button">Cancel Redirect</button>
-                </div>
-
-                <div class="meta" aria-live="polite">Auto-redirect in <span id="countdown">5</span>s</div>
-            </div>
+        <div class="actions">
+          <a class="btn primary" id="homeLink" href="#">Home</a>
+          <button class="btn" id="cancelBtn" type="button">Cancel Redirect</button>
         </div>
-    </main>
 
-    <footer class="site-footer" aria-hidden="true"></footer>
+        <div class="meta" aria-live="polite">Auto-redirect in <span id="countdown">5</span>s</div>
+      </div>
+    </div>
+  </main>
 
-    <script>
-        (function(){
-            const countdown = document.getElementById('countdown');
-            const cancelBtn = document.getElementById('cancelBtn');
-            const backBtn = document.getElementById('backBtn');
-            let t = 5;
-            let canceled = false;
-            countdown.textContent = t;
+  <script>
+    (function () {
+      // Absolute home on GitHub Pages (project site)
+      const GH_HOME = "https://vishnu07122007.github.io/Advance-PORTFOLIO/index.html";
 
-            function stopTimer(id){
-                if(id) clearInterval(id);
-            }
+      // Decide where "home" is:
+      // - If running on github.io under your repo path -> use GH_HOME (avoids leading-slash issues)
+      // - If served locally via http://localhost -> use relative "./index.html"
+      // - If served from some other server/path -> fall back to "./index.html"
+      const isGitHub = location.hostname.endsWith("github.io");
+      const inRepoPath = location.pathname.startsWith("/Advance-PORTFOLIO");
+      const isLocal = location.hostname === "localhost" || location.protocol === "file:";
 
-            const timerId = setInterval(()=>{
-                if(canceled){ stopTimer(timerId); return; }
-                t = t - 1;
-                if(t <= 0){
-                    stopTimer(timerId);
-                    // final update before redirect
-                    countdown.textContent = 0;
-                    // navigate
-                    location.href = '/index.html';
-                    return;
-                }
-                countdown.textContent = t;
-            }, 1000);
+      const HOME_URL = (isGitHub && inRepoPath) ? GH_HOME
+                      : isLocal ? "./index.html"
+                      : "./index.html";
 
-            cancelBtn.addEventListener('click', ()=>{
-                canceled = true;
-                cancelBtn.disabled = true;
-                cancelBtn.setAttribute('aria-pressed','true');
-                countdown.textContent = '—';
-                stopTimer(timerId);
-            });
+      // Hook up the Home button to the computed target
+      const homeLink = document.getElementById("homeLink");
+      homeLink.setAttribute("href", HOME_URL);
 
-            backBtn.addEventListener('click', ()=>{
-                if(history.length > 1){
-                    history.back();
-                }else{
-                    location.href = '/index.html';
-                }
-            });
+      const countdown = document.getElementById("countdown");
+      const cancelBtn = document.getElementById("cancelBtn");
 
-            window.addEventListener('keydown', e=>{
-                if(e.key === 'Escape' && !canceled){
-                    canceled = true;
-                    cancelBtn.disabled = true;
-                    countdown.textContent = '—';
-                    stopTimer(timerId);
-                }
-            });
-        })();
-    </script>
+      let t = 5;
+      let canceled = false;
+      countdown.textContent = t;
+
+      const timerId = setInterval(() => {
+        if (canceled) { clearInterval(timerId); return; }
+        t -= 1;
+        if (t <= 0) {
+          clearInterval(timerId);
+          countdown.textContent = 0;
+          // Use replace so the bad URL doesn’t stay in history
+          location.replace(HOME_URL);
+          return;
+        }
+        countdown.textContent = t;
+      }, 1000);
+
+      cancelBtn.addEventListener("click", () => {
+        canceled = true;
+        cancelBtn.disabled = true;
+        countdown.textContent = "—";
+        clearInterval(timerId);
+      });
+
+      window.addEventListener("keydown", e => {
+        if (e.key === "Escape" && !canceled) {
+          canceled = true;
+          cancelBtn.disabled = true;
+          countdown.textContent = "—";
+          clearInterval(timerId);
+        }
+      });
+    })();
+  </script>
 </body>
 </html>

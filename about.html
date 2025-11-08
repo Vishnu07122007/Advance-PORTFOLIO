@@ -38,7 +38,7 @@
   <nav>
     <ul
       id="nav-links"
-      class="hidden md:flex flex-col md:flex-row gap-0 px-3 text-white font-medium absolute md:static top-16 left-0 bg-black md:bg-transparent w-full md:w-auto border-t md:border-none border-gray-800 divide-y divide-gray-800"
+      class="hidden md:flex flex-col md:flex-row gap-0 px-3 text-white font-medium absolute md:static top-16 left-0 bg-black md:bg-transparent w-full md:w-auto border-t md:border-none border-gray-800 divide-y divide-gray-800 md:divide-y-0"
     >
       <li><a class="block px-4 py-3 hover:text-blue-500 hover:underline underline-offset-4 transition" href="index.html">Home</a></li>
       <li><a class="block px-4 py-3 hover:text-blue-500 hover:underline underline-offset-4 transition" href="about.html">About</a></li>
@@ -241,5 +241,43 @@
         }
       });
     </script>
+    <script>
+  // Highlight current page link(s) in header + any sidebar
+  (function () {
+    // Normalize a pathname to just the file name, with index.html for folders
+    const toPage = (url) => {
+      try {
+        const u = new URL(url, location.href);
+        const file = u.pathname.split("/").pop();
+        return file && file !== "" ? file.toLowerCase() : "index.html";
+      } catch { return ""; }
+    };
+
+    const current = toPage(location.href);
+
+    // Select links from header nav and any sidebar you might add
+    const links = document.querySelectorAll(
+      'header nav a[href], aside a[href], [data-nav] a[href]'
+    );
+
+    links.forEach((a) => {
+      const page = toPage(a.getAttribute("href"));
+      const isHomeMatch =
+        (current === "index.html" && (page === "" || page === "/" || page === "index.html"));
+      const isMatch = isHomeMatch || (page && page === current);
+
+      // Clean any previous state
+      a.classList.remove("text-blue-500", "underline", "md:underline");
+
+      if (isMatch) {
+        a.classList.add("text-blue-500", "underline", "underline-offset-4");
+        a.setAttribute("aria-current", "page");
+      } else {
+        a.removeAttribute("aria-current");
+      }
+    });
+  })();
+</script>
+
   </body>
 </html>

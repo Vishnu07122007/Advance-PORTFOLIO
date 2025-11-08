@@ -1,16 +1,25 @@
 @import "tailwindcss";
 
-/* Skill card responsive min-height */
-.skill-card {
-	min-height: 18rem; /* default for md+ */
+/* Custom CSS should come after Tailwind import */
+
+/* Force header active link to exact blue-500 */
+header nav a[aria-current="page"],
+header nav a[aria-current="page"]:visited {
+  color: #3b82f6 !important; /* blue-500 */
+  font-weight: 700;
+  text-shadow: 0 0 10px rgba(59, 130, 246, 0.35);
 }
 
-/* Reduce min-height on very small screens to prevent tall cards */
-@media (max-width: 639px) {
-	.skill-card {
-		min-height: 10.5rem; /* smaller cards on narrow devices */
-	}
+/* Hover effect also strictly blue-500 */
+header nav a:hover {
+  color: #3b82f6 !important;
 }
 
-/* Center logos inside their container */
-.logo-container img { display: block; margin: 0 auto; }
+/* When underlined (active or hover) — force underline color */
+header nav a[aria-current="page"],
+header nav a:hover {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.35rem;
+  text-decoration-color: #3b82f6 !important;
+}
